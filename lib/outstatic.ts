@@ -8,6 +8,7 @@ export async function markdownToHtml(markdown: string) {
 }
 
 export async function getHomeData() {
+  "use cache";
   const db = await load();
 
   const homePage = await db
