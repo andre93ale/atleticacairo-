@@ -4,5 +4,11 @@
     "slug": "pagine",
     "path": "outstatic/content/pagine",
     "parent": null
+  },
+  {
+    "title": "posts",
+    "slug": "posts",
+    "path": "outstatic/content/posts",
+    "parent": null
   }
 ]
