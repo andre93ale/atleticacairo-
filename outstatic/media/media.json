@@ -1,0 +1,78 @@
+{
+  "commit": "9ef31c17dcfe45c21a28d70374d1dfa60ac1260c",
+  "generated": "2026-12-06T11:47:57.313Z",
+  "media": [
+    {
+      "__outstatic": {
+        "commit": "9ef31c17dcfe45c21a28d70374d1dfa60ac1260c",
+        "hash": "522961334",
+        "path": "public/big_atletica-IzNj.webp"
+      },
+      "alt": "",
+      "filename": "big_atletica-IzNj.webp",
+      "publishedAt": "2026-12-06T11:47:57.312Z",
+      "source": "big-atletica-cairo",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1002760231",
+        "path": "public/file.svg"
+      },
+      "alt": "",
+      "filename": "file.svg",
+      "publishedAt": "2026-12-06T11:47:24.167Z",
+      "source": "big-atletica-cairo",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "3712427942",
+        "path": "public/globe.svg"
+      },
+      "alt": "",
+      "filename": "globe.svg",
+      "publishedAt": "2026-12-06T11:47:24.168Z",
+      "source": "big-atletica-cairo",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "3347360288",
+        "path": "public/next.svg"
+      },
+      "alt": "",
+      "filename": "next.svg",
+      "publishedAt": "2026-12-06T11:47:24.168Z",
+      "source": "big-atletica-cairo",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "2007018554",
+        "path": "public/vercel.svg"
+      },
+      "alt": "",
+      "filename": "vercel.svg",
+      "publishedAt": "2026-12-06T11:47:24.168Z",
+      "source": "big-atletica-cairo",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "442614909",
+        "path": "public/window.svg"
+      },
+      "alt": "",
+      "filename": "window.svg",
+      "publishedAt": "2026-12-06T11:47:24.168Z",
+      "source": "big-atletica-cairo",
+      "type": "image"
+    }
+  ]
+}
