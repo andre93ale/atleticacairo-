@@ -8,6 +8,13 @@
       "required": true,
       "fieldType": "Number",
       "dataType": "number"
+    },
+    "mostraInMenu": {
+      "title": "mostraInMenu ",
+      "description": "scrivi si per mostrarla nel menu (lascialo vuoto per home)",
+      "required": true,
+      "fieldType": "String",
+      "dataType": "string"
     }
   }
 }
