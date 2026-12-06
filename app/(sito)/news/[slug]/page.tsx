@@ -1,13 +1,14 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, markdownToHtml } from "@/lib/outstatic";
 
-export default async function NewsDetailPage({
-  params,
+async function NewsContent({
+  paramsPromise,
 }: {
-  params: Promise<{ slug: string }>;
+  paramsPromise: Promise<{ slug: string }>;
 }) {
-  const { slug } = await params;
+  const { slug } = await paramsPromise;
   const post = await getPostBySlug(slug);
 
   if (!post) {
@@ -55,5 +56,23 @@ export default async function NewsDetailPage({
         dangerouslySetInnerHTML={{ __html: contentHtml }}
       />
     </article>
+  );
+}
+
+export default function NewsDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  return (
+    <Suspense
+      fallback={
+        <div className="py-12 text-center text-slate-500">
+          Caricamento articolo...
+        </div>
+      }
+    >
+      <NewsContent paramsPromise={params} />
+    </Suspense>
   );
 }

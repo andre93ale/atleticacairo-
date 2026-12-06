@@ -1,12 +1,13 @@
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getPageBySlug, markdownToHtml } from "@/lib/outstatic";
 
-export default async function DynamicPage({
-  params,
+async function PageContent({
+  paramsPromise,
 }: {
-  params: Promise<{ slug: string }>;
+  paramsPromise: Promise<{ slug: string }>;
 }) {
-  const { slug } = await params;
+  const { slug } = await paramsPromise;
   const page = await getPageBySlug(slug);
 
   if (!page) {
@@ -17,14 +18,12 @@ export default async function DynamicPage({
 
   return (
     <article className="mx-auto max-w-4xl space-y-8">
-      {/* Intestazione Pagina */}
       <header className="space-y-4 border-b border-slate-200 pb-6">
         <h1 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
           {page.title}
         </h1>
       </header>
 
-      {/* Immagine di copertina (se presente) */}
       {page.coverImage && (
         <div className="overflow-hidden rounded-2xl shadow-md">
           <img
@@ -35,7 +34,6 @@ export default async function DynamicPage({
         </div>
       )}
 
-      {/* Contenuto scritto in Outstatic */}
       {contentHtml && (
         <div
           className="prose prose-lg prose-slate max-w-none rounded-2xl bg-white p-6 shadow-sm md:p-10 prose-headings:text-blue-950 prose-a:text-blue-700"
@@ -43,7 +41,6 @@ export default async function DynamicPage({
         />
       )}
 
-      {/* Box extra automatico solo per la pagina Contatti */}
       {slug === "contatti" && (
         <section className="grid gap-6 rounded-2xl bg-blue-950 p-6 text-white shadow-md md:grid-cols-2 md:p-8">
           <div className="space-y-3 text-sm">
@@ -87,5 +84,23 @@ export default async function DynamicPage({
         </section>
       )}
     </article>
+  );
+}
+
+export default function DynamicPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  return (
+    <Suspense
+      fallback={
+        <div className="py-12 text-center text-slate-500">
+          Caricamento pagina...
+        </div>
+      }
+    >
+      <PageContent paramsPromise={params} />
+    </Suspense>
   );
 }

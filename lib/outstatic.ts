@@ -60,3 +60,39 @@ export async function getMenuPages(): Promise<PaginaCustom[]> {
     .filter((p) => p.mostraInMenu?.toLowerCase() === "si")
     .sort((a, b) => (Number(a.ordine) || 99) - (Number(b.ordine) || 99));
 }
+
+export async function getPageBySlug(
+  slug: string,
+): Promise<PaginaCustom | null> {
+  "use cache";
+  const db = await load();
+
+  const page = (await db
+    .find({ collection: "pagine", slug, status: "published" }, [
+      "title",
+      "slug",
+      "content",
+      "coverImage",
+      "publishedAt",
+    ])
+    .first()) as PaginaCustom | null;
+
+  return page;
+}
+
+export async function getPostBySlug(slug: string) {
+  "use cache";
+  const db = await load();
+
+  const post = await db
+    .find({ collection: "posts", slug, status: "published" }, [
+      "title",
+      "slug",
+      "content",
+      "coverImage",
+      "publishedAt",
+    ])
+    .first();
+
+  return post;
+}
