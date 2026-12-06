@@ -1,65 +1,41 @@
 {
-  "commit": "e29fb520f52bc315c8e3020bbb03c884d6c99a7e",
-  "generated": "2026-12-06T13:01:58.559Z",
+  "commit": "",
+  "generated": "2026-12-06T13:14:26.818Z",
   "media": [
     {
       "__outstatic": {
         "commit": "",
-        "hash": "1002760231",
-        "path": "public/file.svg"
+        "hash": "2746811421",
+        "path": "public/images/5x1000.webp"
       },
       "alt": "",
-      "filename": "file.svg",
-      "publishedAt": "2026-12-06T11:47:24.167Z",
-      "source": "big-atletica-cairo",
+      "filename": "5x1000.webp",
+      "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
       "type": "image"
     },
     {
       "__outstatic": {
         "commit": "",
-        "hash": "3712427942",
-        "path": "public/globe.svg"
+        "hash": "2556519014",
+        "path": "public/images/bg_group.webp"
       },
       "alt": "",
-      "filename": "globe.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
+      "filename": "bg_group.webp",
+      "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
       "type": "image"
     },
     {
       "__outstatic": {
         "commit": "",
-        "hash": "3347360288",
-        "path": "public/next.svg"
+        "hash": "3448983593",
+        "path": "public/images/logo.webp"
       },
       "alt": "",
-      "filename": "next.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
-      "type": "image"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "2007018554",
-        "path": "public/vercel.svg"
-      },
-      "alt": "",
-      "filename": "vercel.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
-      "type": "image"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "442614909",
-        "path": "public/window.svg"
-      },
-      "alt": "",
-      "filename": "window.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
+      "filename": "logo.webp",
+      "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
       "type": "image"
     }
   ]
