@@ -15,6 +15,13 @@
       "required": true,
       "fieldType": "String",
       "dataType": "string"
+    },
+    "linkEsterno": {
+      "title": "linkEsterno",
+      "description": "Link ad altro sito",
+      "required": false,
+      "fieldType": "String",
+      "dataType": "string"
     }
   }
 }
