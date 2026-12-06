@@ -1,11 +1,11 @@
 {
-  "commit": "2b12a978724125bc9f38e3c4a9da982bcb44f763",
-  "generated": "2026-12-06T12:47:11.449Z",
+  "commit": "4c52bebdbc64b9974a43709ff792787dabadaeb8",
+  "generated": "2026-12-06T12:50:47.901Z",
   "metadata": [
     {
       "__outstatic": {
-        "commit": "2b12a978724125bc9f38e3c4a9da982bcb44f763",
-        "hash": "1777194026",
+        "commit": "4c52bebdbc64b9974a43709ff792787dabadaeb8",
+        "hash": "1452149340",
         "path": "outstatic/content/pagine/home.mdx"
       },
       "author": {
