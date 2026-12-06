@@ -1,0 +1,22 @@
+{
+  "commit": "",
+  "generated": "2026-12-06T11:28:25.676Z",
+  "metadata": [
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "3578017596",
+        "path": "outstatic/content/pagine/home.mdx"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-06T11:23:25.560Z",
+      "slug": "home",
+      "status": "published",
+      "title": "Home"
+    }
+  ]
+}
