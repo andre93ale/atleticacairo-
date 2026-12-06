@@ -1,0 +1,91 @@
+import { notFound } from "next/navigation";
+import { getPageBySlug, markdownToHtml } from "@/lib/outstatic";
+
+export default async function DynamicPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const page = await getPageBySlug(slug);
+
+  if (!page) {
+    notFound();
+  }
+
+  const contentHtml = page.content ? await markdownToHtml(page.content) : "";
+
+  return (
+    <article className="mx-auto max-w-4xl space-y-8">
+      {/* Intestazione Pagina */}
+      <header className="space-y-4 border-b border-slate-200 pb-6">
+        <h1 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+          {page.title}
+        </h1>
+      </header>
+
+      {/* Immagine di copertina (se presente) */}
+      {page.coverImage && (
+        <div className="overflow-hidden rounded-2xl shadow-md">
+          <img
+            src={page.coverImage}
+            alt={page.title}
+            className="max-h-96 w-full object-cover"
+          />
+        </div>
+      )}
+
+      {/* Contenuto scritto in Outstatic */}
+      {contentHtml && (
+        <div
+          className="prose prose-lg prose-slate max-w-none rounded-2xl bg-white p-6 shadow-sm md:p-10 prose-headings:text-blue-950 prose-a:text-blue-700"
+          dangerouslySetInnerHTML={{ __html: contentHtml }}
+        />
+      )}
+
+      {/* Box extra automatico solo per la pagina Contatti */}
+      {slug === "contatti" && (
+        <section className="grid gap-6 rounded-2xl bg-blue-950 p-6 text-white shadow-md md:grid-cols-2 md:p-8">
+          <div className="space-y-3 text-sm">
+            <h2 className="text-xl font-bold text-amber-400">
+              Sede e Segreteria
+            </h2>
+            <p>
+              <strong>Stadio Comunale &ldquo;Cesare Brin&rdquo;</strong>
+              <br />
+              Località Vesima — 17014 Cairo Montenotte (SV)
+            </p>
+            <p>
+              <strong>Telefono:</strong> +39 019 502205
+              <br />
+              <strong>Cellulare:</strong> +39 320 479 9526
+            </p>
+            <p>
+              <strong>Email:</strong>{" "}
+              <a
+                href="mailto:cairoatletica@gmail.com"
+                className="text-amber-400 underline"
+              >
+                cairoatletica@gmail.com
+              </a>
+              <br />
+              <strong>PEC:</strong> atleticacairo@pec.it
+            </p>
+            <p className="pt-2 text-blue-200">
+              <strong>Orario Segreteria:</strong> Lunedì dalle 17.00 alle 18.30
+            </p>
+          </div>
+
+          <div className="overflow-hidden rounded-xl bg-slate-800">
+            <iframe
+              title="Mappa Stadio Cesare Brin Cairo Montenotte"
+              src="https://openstreetmap.org"
+              className="h-64 w-full border-0"
+              loading="lazy"
+            />
+          </div>
+        </section>
+      )}
+    </article>
+  );
+}

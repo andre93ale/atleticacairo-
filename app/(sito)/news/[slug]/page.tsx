@@ -1,0 +1,59 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { getPostBySlug, markdownToHtml } from "@/lib/outstatic";
+
+export default async function NewsDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const post = await getPostBySlug(slug);
+
+  if (!post) {
+    notFound();
+  }
+
+  const contentHtml = post.content ? await markdownToHtml(post.content) : "";
+
+  return (
+    <article className="mx-auto max-w-3xl space-y-8">
+      <Link
+        href="/"
+        className="inline-flex items-center text-sm font-semibold text-blue-700 hover:text-blue-950"
+      >
+        ← Torna alla Home
+      </Link>
+
+      <header className="space-y-3">
+        {post.publishedAt && (
+          <time className="text-sm font-medium text-slate-500">
+            {new Date(post.publishedAt).toLocaleDateString("it-IT", {
+              day: "numeric",
+              month: "long",
+              year: "numeric",
+            })}
+          </time>
+        )}
+        <h1 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+          {post.title}
+        </h1>
+      </header>
+
+      {post.coverImage && (
+        <div className="overflow-hidden rounded-2xl shadow-md">
+          <img
+            src={post.coverImage}
+            alt={post.title}
+            className="max-h-[450px] w-full object-cover"
+          />
+        </div>
+      )}
+
+      <div
+        className="prose prose-lg prose-slate max-w-none rounded-2xl bg-white p-6 shadow-sm md:p-10 prose-headings:text-blue-950 prose-a:text-blue-700"
+        dangerouslySetInnerHTML={{ __html: contentHtml }}
+      />
+    </article>
+  );
+}
