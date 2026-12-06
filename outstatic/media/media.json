@@ -1,6 +1,6 @@
 {
-  "commit": "aa42d0e735ef5736ea668656e96d6790ae871804",
-  "generated": "2026-12-06T13:42:49.911Z",
+  "commit": "f3a6bae8ac8d1a7ca8bc975060ec7a3089767ecd",
+  "generated": "2026-12-06T13:54:01.026Z",
   "media": [
     {
       "__outstatic": {
@@ -35,6 +35,18 @@
       "alt": "",
       "filename": "cena_di_natale-1087x1536-UwMj.jpeg",
       "publishedAt": "2026-12-06T13:42:49.910Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "f3a6bae8ac8d1a7ca8bc975060ec7a3089767ecd",
+        "hash": "3057233126",
+        "path": "public/images/iscrizioni2026-1152x1536-U4Mj.webp"
+      },
+      "alt": "",
+      "filename": "iscrizioni2026-1152x1536-U4Mj.webp",
+      "publishedAt": "2026-12-06T13:54:01.026Z",
       "source": "images",
       "type": "image"
     },
