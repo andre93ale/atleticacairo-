@@ -8,4 +8,4 @@ author:
 slug: cena-di-natale-2026
 ---
 
-Venerdì 11 dicembre L’A.S.D. Atletica Cairo è lieta di invitarvi alla Cena di Natale. Come tutti gli anni abbiamo previsto un menù per gli adulti e uno per i bambini. Le prenotazioni sono già aperte. Segnalate anche eventuali allergie e/o intolleranze. Vi chiediamo, cortesemente, per problemi organizzativi, il pagamento anticipato che potete fare presso le sede dell’atletica. Vi aspettiamo numerosi!. ![](public/images/cena_di_natale-1087x1536-UwMj.jpeg)
+Venerdì 11 dicembre L’A.S.D. Atletica Cairo è lieta di invitarvi alla Cena di Natale. Come tutti gli anni abbiamo previsto un menù per gli adulti e uno per i bambini. Le prenotazioni sono già aperte. Segnalate anche eventuali allergie e/o intolleranze. Vi chiediamo, cortesemente, per problemi organizzativi, il pagamento anticipato che potete fare presso le sede dell’atletica. Vi aspettiamo numerosi!. 
