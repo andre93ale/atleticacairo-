@@ -1,6 +1,6 @@
 {
-  "commit": "78ada4043e5004de46a00ff297b282293162c2dd",
-  "generated": "2026-12-06T17:42:14.387Z",
+  "commit": "54c9ff6a93300459bbd819ab5dd5aff5ca52fa91",
+  "generated": "2026-12-06T17:44:33.699Z",
   "metadata": [
     {
       "__outstatic": {
@@ -107,6 +107,24 @@
       "slug": "atleti",
       "status": "published",
       "title": "Atleti"
+    },
+    {
+      "__outstatic": {
+        "commit": "54c9ff6a93300459bbd819ab5dd5aff5ca52fa91",
+        "hash": "3055428162",
+        "path": "outstatic/content/pagine/safeguarding.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "mostraInMenu": "si",
+      "ordine": 3,
+      "publishedAt": "2026-12-06T17:42:41.483Z",
+      "slug": "safeguarding",
+      "status": "published",
+      "title": "Safeguarding"
     }
   ]
 }
