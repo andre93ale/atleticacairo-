@@ -1,6 +1,6 @@
 {
-  "commit": "f69ef2a55d1e80308be1112ede25646208a0c10b",
-  "generated": "2026-12-06T13:14:59.041Z",
+  "commit": "aa42d0e735ef5736ea668656e96d6790ae871804",
+  "generated": "2026-12-06T13:42:49.911Z",
   "metadata": [
     {
       "__outstatic": {
@@ -17,6 +17,22 @@
       "slug": "home",
       "status": "published",
       "title": "Lo Sport la nostra Passione"
+    },
+    {
+      "__outstatic": {
+        "commit": "aa42d0e735ef5736ea668656e96d6790ae871804",
+        "hash": "60217945",
+        "path": "outstatic/content/posts/cena-di-natale-2026.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "posts",
+      "publishedAt": "2026-12-06T13:41:26.383Z",
+      "slug": "cena-di-natale-2026",
+      "status": "published",
+      "title": "Cena di Natale 2026"
     }
   ]
 }
