@@ -1,7 +1,19 @@
 {
-  "commit": "ed58fedcb207239f47fb1ad17ca17a054dfeb977",
-  "generated": "2026-12-06T12:12:24.031Z",
+  "commit": "2b12a978724125bc9f38e3c4a9da982bcb44f763",
+  "generated": "2026-12-06T12:47:11.449Z",
   "media": [
+    {
+      "__outstatic": {
+        "commit": "2b12a978724125bc9f38e3c4a9da982bcb44f763",
+        "hash": "522961334",
+        "path": "public/bg_group-M0MD.webp"
+      },
+      "alt": "",
+      "filename": "bg_group-M0MD.webp",
+      "publishedAt": "2026-12-06T12:47:11.447Z",
+      "source": "big-atletica-cairo",
+      "type": "image"
+    },
     {
       "__outstatic": {
         "commit": "",
