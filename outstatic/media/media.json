@@ -1,65 +1,77 @@
 {
-  "commit": "e29fb520f52bc315c8e3020bbb03c884d6c99a7e",
-  "generated": "2026-12-06T13:01:58.559Z",
+  "commit": "8fe684714ee0302ce5a11404c0916c78c4e0ab40",
+  "generated": "2026-12-06T13:57:37.211Z",
   "media": [
     {
       "__outstatic": {
         "commit": "",
-        "hash": "1002760231",
-        "path": "public/file.svg"
+        "hash": "2746811421",
+        "path": "public/images/5x1000.webp"
       },
       "alt": "",
-      "filename": "file.svg",
-      "publishedAt": "2026-12-06T11:47:24.167Z",
-      "source": "big-atletica-cairo",
+      "filename": "5x1000.webp",
+      "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
       "type": "image"
     },
     {
       "__outstatic": {
         "commit": "",
-        "hash": "3712427942",
-        "path": "public/globe.svg"
+        "hash": "2556519014",
+        "path": "public/images/bg_group.webp"
       },
       "alt": "",
-      "filename": "globe.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
+      "filename": "bg_group.webp",
+      "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "aa42d0e735ef5736ea668656e96d6790ae871804",
+        "hash": "2078682348",
+        "path": "public/images/cena_di_natale-1087x1536-UwMj.jpeg"
+      },
+      "alt": "",
+      "filename": "cena_di_natale-1087x1536-UwMj.jpeg",
+      "publishedAt": "2026-12-06T13:42:49.910Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "f3a6bae8ac8d1a7ca8bc975060ec7a3089767ecd",
+        "hash": "3057233126",
+        "path": "public/images/iscrizioni2026-1152x1536-U4Mj.webp"
+      },
+      "alt": "",
+      "filename": "iscrizioni2026-1152x1536-U4Mj.webp",
+      "publishedAt": "2026-12-06T13:54:01.026Z",
+      "source": "images",
       "type": "image"
     },
     {
       "__outstatic": {
         "commit": "",
-        "hash": "3347360288",
-        "path": "public/next.svg"
+        "hash": "3448983593",
+        "path": "public/images/logo.webp"
       },
       "alt": "",
-      "filename": "next.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
+      "filename": "logo.webp",
+      "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
       "type": "image"
     },
     {
       "__outstatic": {
-        "commit": "",
-        "hash": "2007018554",
-        "path": "public/vercel.svg"
+        "commit": "8fe684714ee0302ce5a11404c0916c78c4e0ab40",
+        "hash": "1803677015",
+        "path": "public/images/runwalk2026-768x1086-kzNT.webp"
       },
       "alt": "",
-      "filename": "vercel.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
-      "type": "image"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "442614909",
-        "path": "public/window.svg"
-      },
-      "alt": "",
-      "filename": "window.svg",
-      "publishedAt": "2026-12-06T11:47:24.168Z",
-      "source": "big-atletica-cairo",
+      "filename": "runwalk2026-768x1086-kzNT.webp",
+      "publishedAt": "2026-12-06T13:57:37.211Z",
+      "source": "images",
       "type": "image"
     }
   ]
