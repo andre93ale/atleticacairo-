@@ -1,6 +1,6 @@
 {
-  "commit": "f3a6bae8ac8d1a7ca8bc975060ec7a3089767ecd",
-  "generated": "2026-12-06T13:54:01.026Z",
+  "commit": "8fe684714ee0302ce5a11404c0916c78c4e0ab40",
+  "generated": "2026-12-06T13:57:37.211Z",
   "media": [
     {
       "__outstatic": {
@@ -59,6 +59,18 @@
       "alt": "",
       "filename": "logo.webp",
       "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8fe684714ee0302ce5a11404c0916c78c4e0ab40",
+        "hash": "1803677015",
+        "path": "public/images/runwalk2026-768x1086-kzNT.webp"
+      },
+      "alt": "",
+      "filename": "runwalk2026-768x1086-kzNT.webp",
+      "publishedAt": "2026-12-06T13:57:37.211Z",
       "source": "images",
       "type": "image"
     }
