@@ -1,6 +1,13 @@
 {
   "title": "posts",
-  "slug": "posts",
   "type": "object",
-  "properties": {}
+  "properties": {
+    "coverImage": {
+      "title": "cover image",
+      "description": "featured image",
+      "required": false,
+      "fieldType": "Image",
+      "dataType": "image"
+    }
+  }
 }
