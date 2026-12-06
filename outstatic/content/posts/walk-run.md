@@ -1,7 +1,7 @@
 ---
 title: Walk & Run
 publishedAt: 2026-12-06T13:56:47.159Z
-status: draft
+status: published
 author:
   name: ""
   picture: https://avatars.githubusercontent.com/u/9781904?v=4

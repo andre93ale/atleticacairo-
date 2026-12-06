@@ -8,9 +8,9 @@
       "input": "public/images",
       "label": "images",
       "name": "images",
-      "output": "public/images"
+      "output": "/images"
     }
   ],
-  "publicMediaPath": "public/images/",
+  "publicMediaPath": "images/",
   "repoMediaPath": "public/images/"
 }

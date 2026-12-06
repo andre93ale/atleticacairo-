@@ -1,6 +1,6 @@
 {
-  "commit": "8fe684714ee0302ce5a11404c0916c78c4e0ab40",
-  "generated": "2026-12-06T13:57:37.211Z",
+  "commit": "",
+  "generated": "2026-12-06T14:21:33.017Z",
   "media": [
     {
       "__outstatic": {
@@ -28,8 +28,8 @@
     },
     {
       "__outstatic": {
-        "commit": "aa42d0e735ef5736ea668656e96d6790ae871804",
-        "hash": "2078682348",
+        "commit": "",
+        "hash": "1564282131",
         "path": "public/images/cena_di_natale-1087x1536-UwMj.jpeg"
       },
       "alt": "",
@@ -40,8 +40,8 @@
     },
     {
       "__outstatic": {
-        "commit": "f3a6bae8ac8d1a7ca8bc975060ec7a3089767ecd",
-        "hash": "3057233126",
+        "commit": "",
+        "hash": "3593818284",
         "path": "public/images/iscrizioni2026-1152x1536-U4Mj.webp"
       },
       "alt": "",
@@ -64,8 +64,8 @@
     },
     {
       "__outstatic": {
-        "commit": "8fe684714ee0302ce5a11404c0916c78c4e0ab40",
-        "hash": "1803677015",
+        "commit": "",
+        "hash": "3847287278",
         "path": "public/images/runwalk2026-768x1086-kzNT.webp"
       },
       "alt": "",
