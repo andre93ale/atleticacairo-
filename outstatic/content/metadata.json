@@ -1,6 +1,6 @@
 {
-  "commit": "82108640ea0acc378c9e4ba95f7241caeb2293b4",
-  "generated": "2026-12-06T14:24:06.394Z",
+  "commit": "22a102ee5353d04f1066c42b1e8cf9f8151067d9",
+  "generated": "2026-12-06T17:40:31.622Z",
   "metadata": [
     {
       "__outstatic": {
@@ -69,6 +69,25 @@
       "slug": "walk-run",
       "status": "published",
       "title": "Walk & Run"
+    },
+    {
+      "__outstatic": {
+        "commit": "22a102ee5353d04f1066c42b1e8cf9f8151067d9",
+        "hash": "1315597209",
+        "path": "outstatic/content/pagine/chi-siamo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "coverImage": "/images/bg_group-scaled-QwMD.webp",
+      "mostraInMenu": "si",
+      "ordine": 1,
+      "publishedAt": "2026-12-06T17:38:21.677Z",
+      "slug": "chi-siamo",
+      "status": "published",
+      "title": "Chi siamo"
     }
   ]
 }
