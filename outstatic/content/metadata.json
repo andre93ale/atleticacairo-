@@ -1,11 +1,11 @@
 {
-  "commit": "9ef31c17dcfe45c21a28d70374d1dfa60ac1260c",
-  "generated": "2026-12-06T11:47:57.313Z",
+  "commit": "4c52bebdbc64b9974a43709ff792787dabadaeb8",
+  "generated": "2026-12-06T12:50:47.901Z",
   "metadata": [
     {
       "__outstatic": {
-        "commit": "9ef31c17dcfe45c21a28d70374d1dfa60ac1260c",
-        "hash": "4176816767",
+        "commit": "4c52bebdbc64b9974a43709ff792787dabadaeb8",
+        "hash": "1452149340",
         "path": "outstatic/content/pagine/home.mdx"
       },
       "author": {
@@ -16,7 +16,7 @@
       "publishedAt": "2026-12-06T11:23:25.560Z",
       "slug": "home",
       "status": "published",
-      "title": "Home"
+      "title": "Lo Sport la nostra Passione"
     }
   ]
 }

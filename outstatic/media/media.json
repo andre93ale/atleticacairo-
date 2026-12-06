@@ -1,16 +1,16 @@
 {
-  "commit": "9ef31c17dcfe45c21a28d70374d1dfa60ac1260c",
-  "generated": "2026-12-06T11:47:57.313Z",
+  "commit": "2b12a978724125bc9f38e3c4a9da982bcb44f763",
+  "generated": "2026-12-06T12:47:11.449Z",
   "media": [
     {
       "__outstatic": {
-        "commit": "9ef31c17dcfe45c21a28d70374d1dfa60ac1260c",
+        "commit": "2b12a978724125bc9f38e3c4a9da982bcb44f763",
         "hash": "522961334",
-        "path": "public/big_atletica-IzNj.webp"
+        "path": "public/bg_group-M0MD.webp"
       },
       "alt": "",
-      "filename": "big_atletica-IzNj.webp",
-      "publishedAt": "2026-12-06T11:47:57.312Z",
+      "filename": "bg_group-M0MD.webp",
+      "publishedAt": "2026-12-06T12:47:11.447Z",
       "source": "big-atletica-cairo",
       "type": "image"
     },
