@@ -76,7 +76,7 @@ async function PageContent({
           <div className="overflow-hidden rounded-xl bg-slate-800">
             <iframe
               title="Mappa Stadio Cesare Brin Cairo Montenotte"
-              src="https://google.com"
+              src="https://www.google.com/maps?ll=44.403985,8.282911&z=15&t=m&hl=it-IT&gl=US&mapclient=embed&cid=4325341920863881208"
               className="h-64 w-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
