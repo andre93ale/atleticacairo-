@@ -1,24 +1,7 @@
 {
-  "commit": "6394a31b4ad8c691707bc9f63176a55d9f0cc425",
-  "generated": "2026-12-06T14:22:17.542Z",
+  "commit": "0f9f778ea18da1beb0dadec296f85d626095dd46",
+  "generated": "2026-12-06T14:22:33.575Z",
   "metadata": [
-    {
-      "__outstatic": {
-        "commit": "6b045c1ed16d17ad6998d6c9dab8a782dc8b1e56",
-        "hash": "3008675176",
-        "path": "outstatic/content/posts/iscrizioni-2026.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "posts",
-      "coverImage": "public/images/iscrizioni2026-1152x1536-U4Mj.webp",
-      "publishedAt": "2026-12-06T13:53:18.156Z",
-      "slug": "iscrizioni-2026",
-      "status": "draft",
-      "title": "Iscrizioni 2026"
-    },
     {
       "__outstatic": {
         "commit": "7d4be4fe852e8cae51a2f7cf27cf03f0966eed66",
@@ -69,6 +52,23 @@
       "slug": "cena-di-natale-2026",
       "status": "published",
       "title": "Cena di Natale 2026"
+    },
+    {
+      "__outstatic": {
+        "commit": "0f9f778ea18da1beb0dadec296f85d626095dd46",
+        "hash": "2238713462",
+        "path": "outstatic/content/posts/iscrizioni-2026.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "posts",
+      "coverImage": "/images/iscrizioni2026-1152x1536-U4Mj.webp",
+      "publishedAt": "2026-12-06T13:53:18.156Z",
+      "slug": "iscrizioni-2026",
+      "status": "published",
+      "title": "Iscrizioni 2026"
     }
   ]
 }
