@@ -5,12 +5,12 @@
       "categories": [
         "image"
       ],
-      "input": "public",
-      "label": "big atletica cairo",
-      "name": "big-atletica-cairo",
-      "output": "images"
+      "input": "public/images",
+      "label": "images",
+      "name": "images",
+      "output": "public/images"
     }
   ],
-  "publicMediaPath": "images/",
-  "repoMediaPath": "public/"
+  "publicMediaPath": "public/images/",
+  "repoMediaPath": "public/images/"
 }
