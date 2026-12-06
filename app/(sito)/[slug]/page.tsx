@@ -75,12 +75,14 @@ async function PageContent({
 
           <div className="overflow-hidden rounded-xl bg-slate-800">
             <iframe
-              title="Mappa Stadio Cesare Brin Cairo Montenotte"
-              src="https://www.google.com/maps?ll=44.403985,8.282911&z=15&t=m&hl=it-IT&gl=US&mapclient=embed&cid=4325341920863881208"
-              className="h-64 w-full border-0"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2850.4218542681106!2d8.280336275880474!3d44.40398850354965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d2c29ec095c181%3A0x3c06b38f753287f8!2sStadio%20Brin!5e0!3m2!1sit!2sit!4v1796581932476!5m2!1sit!2sit"
+              width="600"
+              height="450"
+              style={{ border: 0 }}
+              allowFullScreen
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
+              referrerPolicy="strict-origin-when-cross-origin"
+            ></iframe>
           </div>
         </section>
       )}
