@@ -5,7 +5,7 @@
     "ordine": {
       "title": "ordine",
       "description": "per l'ordine nella Navbar",
-      "required": true,
+      "required": false,
       "fieldType": "Number",
       "dataType": "number"
     },
