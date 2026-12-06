@@ -1,6 +1,6 @@
 {
-  "commit": "",
-  "generated": "2026-12-06T14:21:33.017Z",
+  "commit": "222f4e984a97bd28a8c3c09da8274becc4822c81",
+  "generated": "2026-12-06T17:40:13.140Z",
   "media": [
     {
       "__outstatic": {
@@ -11,6 +11,18 @@
       "alt": "",
       "filename": "5x1000.webp",
       "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "222f4e984a97bd28a8c3c09da8274becc4822c81",
+        "hash": "1087398966",
+        "path": "public/images/bg_group-scaled-QwMD.webp"
+      },
+      "alt": "",
+      "filename": "bg_group-scaled-QwMD.webp",
+      "publishedAt": "2026-12-06T17:40:13.140Z",
       "source": "images",
       "type": "image"
     },
