@@ -1,6 +1,6 @@
 {
-  "commit": "031aa0500edbc661069fc4618d022ec0b62acce3",
-  "generated": "2026-12-06T13:54:13.868Z",
+  "commit": "6b045c1ed16d17ad6998d6c9dab8a782dc8b1e56",
+  "generated": "2026-12-06T13:56:12.216Z",
   "metadata": [
     {
       "__outstatic": {
@@ -38,7 +38,7 @@
     },
     {
       "__outstatic": {
-        "commit": "031aa0500edbc661069fc4618d022ec0b62acce3",
+        "commit": "6b045c1ed16d17ad6998d6c9dab8a782dc8b1e56",
         "hash": "3008675176",
         "path": "outstatic/content/posts/iscrizioni-2026.md"
       },
