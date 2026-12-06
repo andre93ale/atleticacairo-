@@ -1,6 +1,13 @@
 {
   "title": "pagine",
-  "slug": "pagine",
   "type": "object",
-  "properties": {}
+  "properties": {
+    "ordine": {
+      "title": "ordine",
+      "description": "per l'ordine nella Navbar",
+      "required": true,
+      "fieldType": "Number",
+      "dataType": "number"
+    }
+  }
 }
