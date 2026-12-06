@@ -76,9 +76,10 @@ async function PageContent({
           <div className="overflow-hidden rounded-xl bg-slate-800">
             <iframe
               title="Mappa Stadio Cesare Brin Cairo Montenotte"
-              src="https://openstreetmap.org"
+              src="https://google.com"
               className="h-64 w-full border-0"
               loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
             />
           </div>
         </section>
