@@ -1,24 +1,7 @@
 {
-  "commit": "eb501a215b27c9a0aa66bdbcd0f6050cea8bc36e",
-  "generated": "2026-12-06T14:23:19.661Z",
+  "commit": "82108640ea0acc378c9e4ba95f7241caeb2293b4",
+  "generated": "2026-12-06T14:24:06.394Z",
   "metadata": [
-    {
-      "__outstatic": {
-        "commit": "7d4be4fe852e8cae51a2f7cf27cf03f0966eed66",
-        "hash": "2730439560",
-        "path": "outstatic/content/posts/walk-run.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "posts",
-      "coverImage": "public/images/runwalk2026-768x1086-kzNT.webp",
-      "publishedAt": "2026-12-06T13:56:47.159Z",
-      "slug": "walk-run",
-      "status": "draft",
-      "title": "Walk & Run"
-    },
     {
       "__outstatic": {
         "commit": "326e07fd0aac79b7bf0b52d034e04e7b98b62a8e",
@@ -69,6 +52,23 @@
       "slug": "cena-di-natale-2026",
       "status": "published",
       "title": "Cena di Natale 2026"
+    },
+    {
+      "__outstatic": {
+        "commit": "82108640ea0acc378c9e4ba95f7241caeb2293b4",
+        "hash": "2195579553",
+        "path": "outstatic/content/posts/walk-run.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "posts",
+      "coverImage": "/images/runwalk2026-768x1086-kzNT.webp",
+      "publishedAt": "2026-12-06T13:56:47.159Z",
+      "slug": "walk-run",
+      "status": "published",
+      "title": "Walk & Run"
     }
   ]
 }
