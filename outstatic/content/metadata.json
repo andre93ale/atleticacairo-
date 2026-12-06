@@ -1,6 +1,6 @@
 {
-  "commit": "22a102ee5353d04f1066c42b1e8cf9f8151067d9",
-  "generated": "2026-12-06T17:40:31.622Z",
+  "commit": "78ada4043e5004de46a00ff297b282293162c2dd",
+  "generated": "2026-12-06T17:42:14.387Z",
   "metadata": [
     {
       "__outstatic": {
@@ -88,6 +88,25 @@
       "slug": "chi-siamo",
       "status": "published",
       "title": "Chi siamo"
+    },
+    {
+      "__outstatic": {
+        "commit": "78ada4043e5004de46a00ff297b282293162c2dd",
+        "hash": "1744076816",
+        "path": "outstatic/content/pagine/atleti.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "linkEsterno": "https://www.fidal.it/societa/Atletica-Cairo/SV021",
+      "mostraInMenu": "si",
+      "ordine": 2,
+      "publishedAt": "2026-12-06T17:41:06.605Z",
+      "slug": "atleti",
+      "status": "published",
+      "title": "Atleti"
     }
   ]
 }
