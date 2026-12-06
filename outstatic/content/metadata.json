@@ -1,24 +1,7 @@
 {
-  "commit": "7d4be4fe852e8cae51a2f7cf27cf03f0966eed66",
-  "generated": "2026-12-06T13:57:47.928Z",
+  "commit": "326e07fd0aac79b7bf0b52d034e04e7b98b62a8e",
+  "generated": "2026-12-06T14:21:57.944Z",
   "metadata": [
-    {
-      "__outstatic": {
-        "commit": "2d5c40801bf51eed93b7fd5fb38f2f864e10abaa",
-        "hash": "1149625947",
-        "path": "outstatic/content/pagine/home.mdx"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "pagine",
-      "coverImage": "public/images/bg_group.webp",
-      "publishedAt": "2026-12-06T11:23:25.560Z",
-      "slug": "home",
-      "status": "published",
-      "title": "Lo Sport la nostra Passione"
-    },
     {
       "__outstatic": {
         "commit": "ea9e7c5bebd0fc78c97b5c3853d760c0cb30d232",
@@ -69,6 +52,23 @@
       "slug": "walk-run",
       "status": "draft",
       "title": "Walk & Run"
+    },
+    {
+      "__outstatic": {
+        "commit": "326e07fd0aac79b7bf0b52d034e04e7b98b62a8e",
+        "hash": "2644837900",
+        "path": "outstatic/content/pagine/home.mdx"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "coverImage": "/images/bg_group.webp",
+      "publishedAt": "2026-12-06T11:23:25.560Z",
+      "slug": "home",
+      "status": "published",
+      "title": "Lo Sport la nostra Passione"
     }
   ]
 }
