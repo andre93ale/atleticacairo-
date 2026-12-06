@@ -1,6 +1,13 @@
+import { OstDocument } from "outstatic";
 import { load } from "outstatic/server";
 import { remark } from "remark";
 import html from "remark-html";
+
+export type PaginaCustom = OstDocument & {
+  ordine?: number | string;
+  mostraInMenu?: string;
+  linkEsterno?: string;
+};
 
 export async function markdownToHtml(markdown: string) {
   const result = await remark().use(html).process(markdown);
@@ -33,4 +40,23 @@ export async function getHomeData() {
     .toArray();
 
   return { homePage, latestPosts };
+}
+
+export async function getMenuPages(): Promise<PaginaCustom[]> {
+  "use cache";
+  const db = await load();
+
+  const pages = (await db
+    .find({ collection: "pagine", status: "published" }, [
+      "title",
+      "slug",
+      "ordine",
+      "mostraInMenu",
+      "linkEsterno",
+    ])
+    .toArray()) as PaginaCustom[];
+
+  return pages
+    .filter((p) => p.mostraInMenu?.toLowerCase() === "si")
+    .sort((a, b) => (Number(a.ordine) || 99) - (Number(b.ordine) || 99));
 }

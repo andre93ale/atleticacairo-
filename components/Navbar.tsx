@@ -6,34 +6,58 @@ import Link from "next/link";
 export type NavLink = {
   href: string;
   label: string;
+  isExternal?: boolean;
 };
 
 export default function Navbar({ links }: { links: NavLink[] }) {
   const [isOpen, setIsOpen] = useState(false);
 
+  const renderLink = (link: NavLink, mobile = false) => {
+    const className = mobile
+      ? "block rounded-md px-3 py-2 hover:bg-blue-800"
+      : "transition hover:text-amber-400";
+
+    if (link.isExternal) {
+      return (
+        <a
+          href={link.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => setIsOpen(false)}
+          className={className}
+        >
+          {link.label} ↗
+        </a>
+      );
+    }
+
+    return (
+      <Link
+        href={link.href}
+        onClick={() => setIsOpen(false)}
+        className={className}
+      >
+        {link.label}
+      </Link>
+    );
+  };
+
   return (
-    <header className="bg-blue-900 text-white shadow-md">
+    <header className="sticky top-0 z-50 bg-blue-950 text-white shadow-md">
       <nav className="mx-auto max-w-6xl px-4">
         <div className="flex h-16 items-center justify-between">
           <Link
             href="/"
-            className="text-xl font-bold tracking-wide"
+            className="text-xl font-extrabold tracking-wide text-white"
             onClick={() => setIsOpen(false)}
           >
-            ATLETICA CAIRO
+            ATLETICA <span className="text-amber-400">CAIRO</span>
           </Link>
 
           {/* Menu Desktop */}
-          <ul className="hidden gap-6 text-sm font-medium md:flex">
+          <ul className="hidden gap-6 text-sm font-semibold md:flex">
             {links.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className="transition hover:text-blue-200"
-                >
-                  {link.label}
-                </Link>
-              </li>
+              <li key={link.href}>{renderLink(link)}</li>
             ))}
           </ul>
 
@@ -77,20 +101,12 @@ export default function Navbar({ links }: { links: NavLink[] }) {
           </button>
         </div>
 
-        {/* Menu a tendina Mobile */}
+        {/* Menu Mobile */}
         {isOpen && (
-          <div className="border-t border-blue-800 pb-4 pt-2 md:hidden">
+          <div className="border-t border-blue-900 pb-4 pt-2 md:hidden">
             <ul className="flex flex-col space-y-2 text-base font-medium">
               {links.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    onClick={() => setIsOpen(false)}
-                    className="block rounded-md px-3 py-2 hover:bg-blue-800"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
+                <li key={link.href}>{renderLink(link, true)}</li>
               ))}
             </ul>
           </div>
