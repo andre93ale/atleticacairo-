@@ -12,7 +12,7 @@
     "mostraInMenu": {
       "title": "mostraInMenu ",
       "description": "scrivi si per mostrarla nel menu (lascialo vuoto per home)",
-      "required": true,
+      "required": false,
       "fieldType": "String",
       "dataType": "string"
     },
