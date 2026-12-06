@@ -1,6 +1,6 @@
 {
-  "commit": "54c9ff6a93300459bbd819ab5dd5aff5ca52fa91",
-  "generated": "2026-12-06T17:44:33.699Z",
+  "commit": "9190fdbd0c6802dd094b04d77d42253c9aabfd6e",
+  "generated": "2026-12-06T17:46:34.424Z",
   "metadata": [
     {
       "__outstatic": {
@@ -125,6 +125,24 @@
       "slug": "safeguarding",
       "status": "published",
       "title": "Safeguarding"
+    },
+    {
+      "__outstatic": {
+        "commit": "9190fdbd0c6802dd094b04d77d42253c9aabfd6e",
+        "hash": "1409234041",
+        "path": "outstatic/content/pagine/contatti.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "mostraInMenu": "si",
+      "ordine": 4,
+      "publishedAt": "2026-12-06T17:45:37.766Z",
+      "slug": "contatti",
+      "status": "published",
+      "title": "Contatti"
     }
   ]
 }
