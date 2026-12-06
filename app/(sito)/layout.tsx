@@ -28,11 +28,7 @@ export default async function SitoLayout({
         })
       : [
           { href: "/chi-siamo", label: "Chi siamo" },
-          {
-            href: "https://www.fidal.it/societa/Atletica-Cairo/SV021",
-            label: "Atleti",
-            isExternal: true,
-          },
+          { href: "https://fidal.it", label: "Atleti", isExternal: true },
           { href: "/safeguarding", label: "Safeguarding" },
           { href: "/contatti", label: "Contatti" },
         ];
