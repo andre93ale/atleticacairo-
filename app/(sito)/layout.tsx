@@ -37,7 +37,7 @@ export default async function SitoLayout({
 
   return (
     <html lang="it">
-      <body className="flex min-h-screen flex-col bg-[#f1fafa] text-[#0c101a]">
+      <body className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
         <Navbar links={menuLinks} />
 
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">

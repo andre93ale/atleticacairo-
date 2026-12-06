@@ -26,7 +26,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
           onClick={() => setIsOpen(false)}
           className={className}
         >
-          {link.label} ↗
+          {link.label}
         </a>
       );
     }
@@ -45,17 +45,22 @@ export default function Navbar({ links }: { links: NavLink[] }) {
   return (
     <header className="sticky top-0 z-50 bg-blue-950 text-white shadow-md">
       <nav className="mx-auto max-w-6xl px-4">
-        <div className="flex h-16 items-center justify-between">
+        <div className="relative flex h-20 items-center justify-end md:justify-between">
+          {/* Logo centrato su mobile, a sinistra su desktop */}
           <Link
             href="/"
-            className="text-xl font-extrabold tracking-wide text-white"
+            className="absolute left-1/2 flex -translate-x-1/2 items-center md:static md:translate-x-0"
             onClick={() => setIsOpen(false)}
           >
-            ATLETICA <span className="text-amber-400">CAIRO</span>
+            <img
+              src="/images/logo.webp"
+              alt="Logo A.S.D. Atletica Cairo"
+              className="h-14 w-auto object-contain"
+            />
           </Link>
 
           {/* Menu Desktop */}
-          <ul className="hidden gap-6 text-sm font-semibold md:flex">
+          <ul className="hidden gap-8 text-base font-semibold md:flex">
             {links.map((link) => (
               <li key={link.href}>{renderLink(link)}</li>
             ))}
@@ -104,7 +109,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
         {/* Menu Mobile */}
         {isOpen && (
           <div className="border-t border-blue-900 pb-4 pt-2 md:hidden">
-            <ul className="flex flex-col space-y-2 text-base font-medium">
+            <ul className="flex flex-col space-y-2 text-lg font-medium">
               {links.map((link) => (
                 <li key={link.href}>{renderLink(link, true)}</li>
               ))}
