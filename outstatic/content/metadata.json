@@ -1,6 +1,6 @@
 {
-  "commit": "9ef39edfa355c2ac8fd272a5537160ffb45139ad",
-  "generated": "2026-12-07T18:54:46.272Z",
+  "commit": "23113cb102ba164cbff1754daae964001fdb39a8",
+  "generated": "2026-12-07T19:31:02.049Z",
   "metadata": [
     {
       "__outstatic": {
@@ -503,6 +503,24 @@
       "slug": "speciale-45",
       "status": "published",
       "title": "Speciale 45°"
+    },
+    {
+      "__outstatic": {
+        "commit": "23113cb102ba164cbff1754daae964001fdb39a8",
+        "hash": "2613430045",
+        "path": "outstatic/content/pagine/calcoli-e-percorsi.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "mostraInMenu": "si",
+      "ordine": 3,
+      "publishedAt": "2026-12-07T19:30:04.181Z",
+      "slug": "calcoli-e-percorsi",
+      "status": "published",
+      "title": "Calcoli e Percorsi"
     }
   ]
 }
