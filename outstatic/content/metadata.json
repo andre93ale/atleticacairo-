@@ -1,6 +1,6 @@
 {
-  "commit": "7a97e47309bddd22e2a99d95a019aab48d2b04cd",
-  "generated": "2026-12-07T16:25:34.502Z",
+  "commit": "5577012d615e8d81b3577506021f74cf63751efe",
+  "generated": "2026-12-07T16:27:13.071Z",
   "metadata": [
     {
       "__outstatic": {
@@ -299,6 +299,26 @@
       "slug": "giuseppe-ferro",
       "status": "published",
       "title": "Giuseppe Ferro"
+    },
+    {
+      "__outstatic": {
+        "commit": "5577012d615e8d81b3577506021f74cf63751efe",
+        "hash": "437999896",
+        "path": "outstatic/content/team/dott-roberto-rodino.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/dott_roberto_rodino-Y0Nz.webp",
+      "gruppo": "dirigenza",
+      "ordine": 5,
+      "publishedAt": "2026-12-07T16:26:02.720Z",
+      "ruolo": "Medico Ufficiale",
+      "slug": "dott-roberto-rodino",
+      "status": "published",
+      "title": "Dott. Roberto Rodino"
     }
   ]
 }
