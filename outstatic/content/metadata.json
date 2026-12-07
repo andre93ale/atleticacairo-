@@ -1,6 +1,6 @@
 {
-  "commit": "a7b66dff016a4ad78495c0d523b268dfdc3247ec",
-  "generated": "2026-12-07T16:38:22.177Z",
+  "commit": "a2f8ac13bd18e6083b950c3b9e7f99001f57767c",
+  "generated": "2026-12-07T16:39:08.912Z",
   "metadata": [
     {
       "__outstatic": {
@@ -430,6 +430,25 @@
       "slug": "paula-amendola",
       "status": "published",
       "title": "Paula Amendola"
+    },
+    {
+      "__outstatic": {
+        "commit": "a2f8ac13bd18e6083b950c3b9e7f99001f57767c",
+        "hash": "2900115248",
+        "path": "outstatic/content/team/marco-petenzi.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/marco_petenzi-k3OT.webp",
+      "gruppo": "allenatori",
+      "ordine": 18,
+      "publishedAt": "2026-12-07T16:38:38.359Z",
+      "slug": "marco-petenzi",
+      "status": "published",
+      "title": "Marco Petenzi"
     }
   ]
 }
