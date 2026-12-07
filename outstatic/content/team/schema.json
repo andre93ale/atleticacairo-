@@ -15,6 +15,13 @@
       "required": false,
       "fieldType": "Number",
       "dataType": "number"
+    },
+    "gruppo": {
+      "title": "gruppo",
+      "description": "",
+      "required": false,
+      "fieldType": "String",
+      "dataType": "string"
     }
   }
 }
