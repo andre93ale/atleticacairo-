@@ -1,6 +1,6 @@
 {
-  "commit": "3b001c79ffb172940237a63646451490caacb69c",
-  "generated": "2026-12-07T17:11:36.306Z",
+  "commit": "78d59fccdbb0fb1aeb00a156d804fc7c6492e42f",
+  "generated": "2026-12-07T17:12:40.734Z",
   "metadata": [
     {
       "__outstatic": {
@@ -319,25 +319,6 @@
     },
     {
       "__outstatic": {
-        "commit": "de3f74adca8907b43c36f01f79150de3a8736ace",
-        "hash": "2771386412",
-        "path": "outstatic/content/team/gloria-caviglia.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "team",
-      "coverImage": "/images/caviglia-gloria-11-208x300-1-kyNT.webp",
-      "gruppo": "allenatori",
-      "ordine": 13,
-      "publishedAt": "2026-12-07T16:33:56.241Z",
-      "slug": "gloria-caviglia",
-      "status": "published",
-      "title": "Gloria Caviglia"
-    },
-    {
-      "__outstatic": {
         "commit": "1f25bd80867ee0c862c3b26b1157af0f6ae06812",
         "hash": "2819067245",
         "path": "outstatic/content/team/alice-varaldo.md"
@@ -469,6 +450,25 @@
       "slug": "clara-rivera",
       "status": "published",
       "title": "Clara Rivera"
+    },
+    {
+      "__outstatic": {
+        "commit": "78d59fccdbb0fb1aeb00a156d804fc7c6492e42f",
+        "hash": "3786587210",
+        "path": "outstatic/content/team/gloria-caviglia.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/caviglia-gloria-11-208x300-1-kyNT.webp",
+      "gruppo": "dirigenza, allenatori",
+      "ordine": 3,
+      "publishedAt": "2026-12-07T16:33:56.241Z",
+      "slug": "gloria-caviglia",
+      "status": "published",
+      "title": "Gloria Caviglia"
     }
   ]
 }
