@@ -1,6 +1,6 @@
 {
-  "commit": "e6d0485cd0b5d3da5d1b3916a1deb53f24e2d1d2",
-  "generated": "2026-12-07T19:31:21.082Z",
+  "commit": "1908a736cec413b4165f4d7162cf7106cd9c8ac4",
+  "generated": "2026-12-07T19:31:44.383Z",
   "metadata": [
     {
       "__outstatic": {
@@ -88,24 +88,6 @@
       "slug": "atleti",
       "status": "published",
       "title": "Atleti"
-    },
-    {
-      "__outstatic": {
-        "commit": "9190fdbd0c6802dd094b04d77d42253c9aabfd6e",
-        "hash": "1409234041",
-        "path": "outstatic/content/pagine/contatti.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "pagine",
-      "mostraInMenu": "si",
-      "ordine": 4,
-      "publishedAt": "2026-12-06T17:45:37.766Z",
-      "slug": "contatti",
-      "status": "published",
-      "title": "Contatti"
     },
     {
       "__outstatic": {
@@ -521,6 +503,24 @@
       "slug": "safeguarding",
       "status": "published",
       "title": "Safeguarding"
+    },
+    {
+      "__outstatic": {
+        "commit": "1908a736cec413b4165f4d7162cf7106cd9c8ac4",
+        "hash": "2709437989",
+        "path": "outstatic/content/pagine/contatti.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "mostraInMenu": "si",
+      "ordine": 5,
+      "publishedAt": "2026-12-06T17:45:37.766Z",
+      "slug": "contatti",
+      "status": "published",
+      "title": "Contatti"
     }
   ]
 }
