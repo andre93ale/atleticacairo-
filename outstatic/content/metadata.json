@@ -1,6 +1,6 @@
 {
-  "commit": "927cb8ebaa231eab2a138f2daca7aeef899b0480",
-  "generated": "2026-12-06T19:23:29.670Z",
+  "commit": "ae2d77a15a9f654841d25288427aaecdcfeae9a9",
+  "generated": "2026-12-07T15:41:52.389Z",
   "metadata": [
     {
       "__outstatic": {
@@ -128,8 +128,8 @@
     },
     {
       "__outstatic": {
-        "commit": "927cb8ebaa231eab2a138f2daca7aeef899b0480",
-        "hash": "4229477788",
+        "commit": "ae2d77a15a9f654841d25288427aaecdcfeae9a9",
+        "hash": "3027044568",
         "path": "outstatic/content/pagine/safeguarding.md"
       },
       "author": {
