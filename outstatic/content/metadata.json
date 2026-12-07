@@ -1,6 +1,6 @@
 {
-  "commit": "b49e9dfd7e4476765b1503ead8e860102f3fcc04",
-  "generated": "2026-12-07T16:24:32.834Z",
+  "commit": "7a97e47309bddd22e2a99d95a019aab48d2b04cd",
+  "generated": "2026-12-07T16:25:34.502Z",
   "metadata": [
     {
       "__outstatic": {
@@ -279,6 +279,26 @@
       "slug": "flavio-bertuzzo",
       "status": "published",
       "title": "Flavio Bertuzzo"
+    },
+    {
+      "__outstatic": {
+        "commit": "7a97e47309bddd22e2a99d95a019aab48d2b04cd",
+        "hash": "4015652206",
+        "path": "outstatic/content/team/giuseppe-ferro.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/ferro-236x300-1-U3Nz.webp",
+      "gruppo": "dirigenza",
+      "ordine": 4,
+      "publishedAt": "2026-12-07T16:24:48.135Z",
+      "ruolo": "Consigliere",
+      "slug": "giuseppe-ferro",
+      "status": "published",
+      "title": "Giuseppe Ferro"
     }
   ]
 }
