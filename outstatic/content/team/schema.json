@@ -2,13 +2,6 @@
   "title": "team",
   "type": "object",
   "properties": {
-    "dirigenza": {
-      "title": "dirigenza",
-      "description": "",
-      "required": false,
-      "fieldType": "String",
-      "dataType": "string"
-    },
     "ruolo": {
       "title": "ruolo",
       "description": "",
