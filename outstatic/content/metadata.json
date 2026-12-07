@@ -1,6 +1,6 @@
 {
-  "commit": "02a11a35b07a19e4ec8b7ef50578e237f6e28238",
-  "generated": "2026-12-07T17:52:58.212Z",
+  "commit": "c9033acc70a00f17d6d2a8883e3268099536116d",
+  "generated": "2026-12-07T18:44:47.822Z",
   "metadata": [
     {
       "__outstatic": {
@@ -487,6 +487,22 @@
       "slug": "statuto",
       "status": "published",
       "title": "Statuto"
+    },
+    {
+      "__outstatic": {
+        "commit": "c9033acc70a00f17d6d2a8883e3268099536116d",
+        "hash": "722536847",
+        "path": "outstatic/content/pagine/speciale-45.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-07T18:43:22.577Z",
+      "slug": "speciale-45",
+      "status": "published",
+      "title": "Speciale 45°"
     }
   ]
 }
