@@ -1,6 +1,6 @@
 {
-  "commit": "39897638e5c8964629de8d123ee2cc090fc21d2e",
-  "generated": "2026-12-07T17:20:20.844Z",
+  "commit": "7c1d83f00af884113f5157c6d1e3b5b5c3b225c1",
+  "generated": "2026-12-07T17:44:36.873Z",
   "metadata": [
     {
       "__outstatic": {
@@ -471,6 +471,22 @@
       "slug": "clara-rivera",
       "status": "published",
       "title": "Clara Rivera"
+    },
+    {
+      "__outstatic": {
+        "commit": "7c1d83f00af884113f5157c6d1e3b5b5c3b225c1",
+        "hash": "3223330714",
+        "path": "outstatic/content/pagine/statuto.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-07T17:43:15.089Z",
+      "slug": "statuto",
+      "status": "published",
+      "title": "Statuto"
     }
   ]
 }
