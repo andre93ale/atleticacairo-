@@ -1,6 +1,6 @@
 {
-  "commit": "ba927648cca64a51b3db83462f8a7ba4d526d87e",
-  "generated": "2026-12-07T16:23:23.499Z",
+  "commit": "b49e9dfd7e4476765b1503ead8e860102f3fcc04",
+  "generated": "2026-12-07T16:24:32.834Z",
   "metadata": [
     {
       "__outstatic": {
@@ -259,6 +259,26 @@
       "slug": "clara-rivera",
       "status": "published",
       "title": "Clara Rivera"
+    },
+    {
+      "__outstatic": {
+        "commit": "b49e9dfd7e4476765b1503ead8e860102f3fcc04",
+        "hash": "3289020225",
+        "path": "outstatic/content/team/flavio-bertuzzo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/bertuzzo-flavio-225x300-1-UwOT.webp",
+      "gruppo": "dirigenza",
+      "ordine": 6,
+      "publishedAt": "2026-12-07T16:23:41.949Z",
+      "ruolo": "Consigliere",
+      "slug": "flavio-bertuzzo",
+      "status": "published",
+      "title": "Flavio Bertuzzo"
     }
   ]
 }
