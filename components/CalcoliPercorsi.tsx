@@ -5,7 +5,7 @@ import { PERCORSI_LIST } from "@/lib/percorsiData";
 import CalcolatorePasso from "@/components/CalcolatorePasso";
 
 export default function CalcoliPercorsi() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggleItem = (index: number) => {
     setOpenIndex((prev) => (prev === index ? null : index));
@@ -46,7 +46,20 @@ export default function CalcoliPercorsi() {
                 </button>
                 {isOpen && (
                   <div className="border-t border-slate-100 px-5 py-4 text-base leading-relaxed text-[#0c101a]">
-                    {percorso.spiegazione}
+                    <p>{percorso.spiegazione}</p>
+                    {percorso.mappaUrl && (
+                      <div className="mt-3">
+                        <a
+                          href={percorso.mappaUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 font-bold text-blue-700 underline transition hover:text-blue-950"
+                        >
+                          <span>Mappa</span>
+                          <span aria-hidden="true">↗</span>
+                        </a>
+                      </div>
+                    )}
                   </div>
                 )}
               </div>
