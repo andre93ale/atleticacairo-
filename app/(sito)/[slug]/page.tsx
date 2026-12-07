@@ -1,4 +1,3 @@
-import CalcoliPercorsi from "@/components/CalcoliPercorsi";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getPageBySlug, getTeamMembers, markdownToHtml } from "@/lib/outstatic";
@@ -268,11 +267,7 @@ async function PageContent({
         </section>
       )}
       {/* Blocco automatico Calcolo Passo e Velocità */}
-<<<<<<< HEAD
       {slug === "calcoli-e-percorsi" && <CalcoliPercorsi />}
-=======
-      {slug === "calcolo-passo-velocita" && <CalcoliPercorsi />}
->>>>>>> b157fd106e238d34f434a27281c3eb5c7b98a803
     </article>
   );
 }
