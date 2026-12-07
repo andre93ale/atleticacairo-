@@ -44,7 +44,7 @@ export default async function SitoLayout({
   const menuLinks: NavLink[] = [{ href: "/", label: "Home" }, ...dynamicLinks];
 
   return (
-    <html lang="it" className={poppins.variable}>
+    <html lang="it" className={poppins.variable} overflow-x-hidden="true">
       <body className="flex min-h-screen flex-col overflow-x-hidden bg-[#f1fafa] font-sans text-[1.125rem] leading-relaxed text-[#0c101a]">
         <Suspense
           fallback={
