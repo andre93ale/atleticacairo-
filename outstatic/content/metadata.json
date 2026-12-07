@@ -1,6 +1,6 @@
 {
-  "commit": "1f25bd80867ee0c862c3b26b1157af0f6ae06812",
-  "generated": "2026-12-07T16:36:30.720Z",
+  "commit": "2ad83e8236d06210448b0b40088d275db8890acc",
+  "generated": "2026-12-07T16:37:21.350Z",
   "metadata": [
     {
       "__outstatic": {
@@ -392,6 +392,25 @@
       "slug": "alice-varaldo",
       "status": "published",
       "title": "Alice Varaldo"
+    },
+    {
+      "__outstatic": {
+        "commit": "2ad83e8236d06210448b0b40088d275db8890acc",
+        "hash": "1496146171",
+        "path": "outstatic/content/team/brignone-valerio.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/valerio_brignone-k3Nj.webp",
+      "gruppo": "allenatori",
+      "ordine": 16,
+      "publishedAt": "2026-12-07T16:36:48.560Z",
+      "slug": "brignone-valerio",
+      "status": "published",
+      "title": "Brignone Valerio"
     }
   ]
 }
