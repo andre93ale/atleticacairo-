@@ -15,6 +15,13 @@
       "required": false,
       "fieldType": "String",
       "dataType": "string"
+    },
+    "ordine": {
+      "title": "ordine",
+      "description": "",
+      "required": false,
+      "fieldType": "Number",
+      "dataType": "number"
     }
   }
 }
