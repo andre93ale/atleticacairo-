@@ -1,6 +1,6 @@
 {
-  "commit": "091fbac2863383e4e96e9aa126f0fb9d8308a57a",
-  "generated": "2026-12-07T16:03:05.558Z",
+  "commit": "c6835d4c0a25d062ef99ba562afd38db83ae7a32",
+  "generated": "2026-12-07T16:03:54.507Z",
   "metadata": [
     {
       "__outstatic": {
@@ -143,6 +143,22 @@
       "slug": "chi-siamo",
       "status": "published",
       "title": "Chi siamo"
+    },
+    {
+      "__outstatic": {
+        "commit": "c6835d4c0a25d062ef99ba562afd38db83ae7a32",
+        "hash": "2619386794",
+        "path": "outstatic/content/pagine/dirigenza-e-allenatori.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-07T16:03:29.235Z",
+      "slug": "dirigenza-e-allenatori",
+      "status": "published",
+      "title": "Dirigenza e Allenatori"
     }
   ]
 }
