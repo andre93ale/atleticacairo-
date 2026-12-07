@@ -10,9 +10,10 @@ slug: statuto
 
 **Statuto**
 
-**Della Associazione Sportiva Dilettantistica “Atletica Cairo” di Cairo Montenotte****Art. 1 – Denominazione**
+**Della Associazione Sportiva Dilettantistica “Atletica Cairo” di Cairo Montenotte**
 
-\
+**Art. 1 – Denominazione**
+
 E’ costituita ‘associazione denominata “Atletica Cairo — Associazione Sportiva Dilettantistica”.
 
 L’Associazione regola il proprio funzionamento in base alle norme del presente Statuto.
@@ -57,7 +58,7 @@ E’ pertanto vietata la distribuzione, anche in modo indiretto, di utili, avanz
 **Art.6 rappresentanza legale**Il Presidente rappresenta l’Associazione nei rapporti con i terzi; convoca e presiede l’assemblea dei soci ed il Consiglio Direttivo; presenta all’assemblea degli associati il bilancio consuntivo e la relazione annuale; può adottare provvedimenti urgenti necessari, informando tempestivamente i membri del Consiglio Direttivo; ha
 
 \
-la firma e la rappresentanza sociale e legale dell’Associazione nei confronti dei terzi e in giudizio.Art. 7 — Riconoscimento a fini sportivi e certificazione**
+la firma e la rappresentanza sociale e legale dell’Associazione nei confronti dei terzi e in giudizio.Art. 7 — Riconoscimento a fini sportivi e certificazione\*\*
 
 \
 **7.1 — Riconoscimento a fini sportivi**Al fine di ottenere il riconoscimento a fini sportivi l’Associazione potrà affiliarsi alle Federazioni Sportive Nazionali, Discipline Associate e Enti di Promozione riconosciuti dal CONI e/o dal CIP, per le discipline sportive dagli stessi riconosciute , accettando incondizionatamente di conformarsi alle norme ed alle direttive del
@@ -81,7 +82,7 @@ L’Associazione tramite l’affiliazione chiederà l’iscrizione nel Registro 
 \
 dall’Assemblea, salvo diversa decisione assunta dall’apposita Assemblea che, in tal caso, dovrà anche provvedere sugli effetti delle delibere in corso di esecuzione.
 
-**I SOCI****Art. 9 — Soci**
+**I SOCI\*\*\*\*Art. 9 — Soci**
 
 \
 L’Associazione si può comporre di un numero illimitato di soci.
@@ -162,7 +163,7 @@ L’esclusione viene deliberata dal Consiglio Direttivo con provvedimento motiva
 
 L’associato escluso con provvedimento definitivo non potrà essere più ammesso.
 
-**ORGANI SOCIALI****Art. 14 — Organi Sociali**
+**ORGANI SOCIALI\*\*\*\*Art. 14 — Organi Sociali**
 
 \
 Sono Organi dell’Associazione:a) L’Assemblea dei Soci;

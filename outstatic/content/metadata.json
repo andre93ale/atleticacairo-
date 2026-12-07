@@ -1,6 +1,6 @@
 {
-  "commit": "7c1d83f00af884113f5157c6d1e3b5b5c3b225c1",
-  "generated": "2026-12-07T17:44:36.873Z",
+  "commit": "d508aa86bcc2a95ee75c2969db2b3783778c89dc",
+  "generated": "2026-12-07T17:51:35.110Z",
   "metadata": [
     {
       "__outstatic": {
@@ -474,8 +474,8 @@
     },
     {
       "__outstatic": {
-        "commit": "7c1d83f00af884113f5157c6d1e3b5b5c3b225c1",
-        "hash": "3223330714",
+        "commit": "d508aa86bcc2a95ee75c2969db2b3783778c89dc",
+        "hash": "3204451324",
         "path": "outstatic/content/pagine/statuto.md"
       },
       "author": {
