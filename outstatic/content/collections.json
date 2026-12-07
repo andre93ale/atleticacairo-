@@ -10,5 +10,11 @@
     "slug": "posts",
     "path": "outstatic/content/posts",
     "parent": null
+  },
+  {
+    "title": "team",
+    "slug": "team",
+    "path": "outstatic/content/team",
+    "parent": null
   }
 ]
