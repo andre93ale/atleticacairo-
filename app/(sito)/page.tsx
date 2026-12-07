@@ -11,7 +11,7 @@ export default async function HomePage() {
   return (
     <div className="space-y-16">
       {/* 1. HERO BANNER (Larghezza piena edge-to-edge sotto l'header trasparente) */}
-      <section className="relative left-1/2 -mt-8 w-screen -translate-x-1/2 overflow-hidden bg-blue-950 pt-36 pb-20 text-white shadow-xl md:pt-44 md:pb-28">
+      <section className="relative w-full overflow-hidden bg-blue-950 pt-36 pb-20 text-white shadow-xl md:pt-44 md:pb-28">
         {homePage?.coverImage && (
           <img
             src={homePage.coverImage}
@@ -50,7 +50,7 @@ export default async function HomePage() {
       </section>
 
       {/* 2. NEWS & EVENTI */}
-      <section className="space-y-6">
+      <section className="mx-auto max-w-6xl space-y-6 px-4">
         <h2 className="text-2xl font-bold text-blue-950 md:text-3xl text-center">
           News ed Eventi
         </h2>
@@ -98,7 +98,7 @@ export default async function HomePage() {
       </section>
 
       {/* 3. SEZIONE PASSIONE (Sfondo trasparente, senza bordo né ombra) */}
-      <section className="grid items-center gap-10 py-6 md:grid-cols-2 md:py-10">
+      <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-6 md:grid-cols-2 md:py-10">
         <div className="space-y-5">
           <span className="inline-block text-sm font-bold uppercase tracking-widest text-blue-800">
             Cairo Montenotte, SV
@@ -137,7 +137,7 @@ export default async function HomePage() {
       </section>
 
       {/* 4. ATLETICA CAIRO & 4 PUNTI DI FORZA (Stile originale atleticacairo.it) */}
-      <section className="relative left-1/2 w-screen -translate-x-1/2 bg-[#0c101a] py-14 text-white shadow-xl md:py-16">
+      <section className="w-full bg-[#0c101a] py-14 text-white shadow-xl md:py-16">
         <div className="mx-auto max-w-6xl px-4">
           {/* Intestazione sezione */}
           <div className="mb-12 text-center">
@@ -336,8 +336,18 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 5. SEZIONE PER TENERSI IN FORMA AD OGNI ETA' (Sfondo trasparente, senza bordo né ombra) */}
-      <section className="grid items-center gap-10 py-6 md:grid-cols-2 md:py-10">
+      {/* 6. SEZIONE PER TENERSI IN FORMA AD OGNI ETÀ */}
+      <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-6 md:grid-cols-2 md:py-10">
+        {/* Immagine a sinistra su desktop per alternare il layout */}
+        <div className="overflow-hidden rounded-2xl shadow-md md:order-first">
+          <img
+            src="/images/iva3136-2-U1MD.webp"
+            alt="Per tenersi in forma ad ogni età"
+            className="h-full max-h-96 w-full object-cover"
+          />
+        </div>
+
+        {/* Testo e pulsante */}
         <div className="space-y-5">
           <span className="inline-block text-sm font-bold uppercase tracking-widest text-blue-800">
             Richiedi informazioni in sede
@@ -354,17 +364,12 @@ export default async function HomePage() {
             </Link>
           </div>
         </div>
-        <div className="overflow-hidden rounded-2xl shadow-md">
-          <img
-            src="/images/iva3136-2-U1MD.webp"
-            alt="Per tenersi in forma"
-            className="h-full max-h-96 w-full object-cover"
-          />
-        </div>
       </section>
 
       {/* 5. BANNER 5 X MILLE CON MODALE */}
-      <CinquePerMilleModal />
+      <div className="mx-auto max-w-6xl px-4 pb-12">
+        <CinquePerMilleModal />
+      </div>
     </div>
   );
 }

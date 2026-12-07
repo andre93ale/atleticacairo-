@@ -53,9 +53,7 @@ export default async function SitoLayout({
         >
           <Navbar links={menuLinks} />
         </Suspense>
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
-          {children}
-        </main>
+        <main className="w-full flex-1">{children}</main>
 
         <footer className="bg-slate-950 text-slate-300">
           <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3">

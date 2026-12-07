@@ -17,7 +17,7 @@ async function PageContent({
   const contentHtml = page.content ? await markdownToHtml(page.content) : "";
 
   return (
-    <article className="mx-auto max-w-4xl space-y-8">
+    <article className="mx-auto max-w-4xl space-y-8 px-4 py-8">
       <header className="space-y-4 border-b border-slate-200 pb-6">
         <h1 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
           {page.title}

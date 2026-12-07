@@ -18,7 +18,7 @@ async function NewsContent({
   const contentHtml = post.content ? await markdownToHtml(post.content) : "";
 
   return (
-    <article className="mx-auto max-w-3xl space-y-8">
+    <article className="mx-auto max-w-3xl space-y-8 px-4 py-8">
       <Link
         href="/"
         className="inline-flex items-center text-sm font-semibold text-blue-700 hover:text-blue-950"
