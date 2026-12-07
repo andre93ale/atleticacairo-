@@ -1,6 +1,6 @@
 {
-  "commit": "aa55f92a7ea05bcd83286318c0578df1958cd56e",
-  "generated": "2026-12-07T17:09:52.807Z",
+  "commit": "c2ee0f497a0fa27ab1e94e933fc929f1678c0052",
+  "generated": "2026-12-07T17:10:46.631Z",
   "metadata": [
     {
       "__outstatic": {
@@ -452,8 +452,8 @@
     },
     {
       "__outstatic": {
-        "commit": "aa55f92a7ea05bcd83286318c0578df1958cd56e",
-        "hash": "105469289",
+        "commit": "c2ee0f497a0fa27ab1e94e933fc929f1678c0052",
+        "hash": "3167271934",
         "path": "outstatic/content/team/silvia-ferraro.md"
       },
       "author": {
@@ -462,7 +462,7 @@
       },
       "collection": "team",
       "coverImage": "/images/ferraro-258x300-1-k2OD.webp",
-      "gruppo": "allenatori",
+      "gruppo": "dirigenza, allenatori",
       "ordine": 2,
       "publishedAt": "2026-12-07T16:32:53.617Z",
       "ruolo": "dirigenza, allenatori",
