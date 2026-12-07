@@ -18,12 +18,18 @@ async function PageContent({
 
   return (
     <article className="mx-auto max-w-4xl space-y-8 px-4 py-8">
-      <header className="space-y-4 border-b border-slate-200 pb-6">
+      <header
+        className={`space-y-4 border-b border-slate-200 pb-6 ${
+          slug === "safeguarding" ? "text-center" : ""
+        }`}
+      >
         <h1 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
           {page.title}
         </h1>
       </header>
-
+      <h3 className="text-lg font-bold text-blue-950 md:text-xl text-center">
+        Tutela dei Diritti
+      </h3>
       {page.coverImage && (
         <div className="overflow-hidden rounded-2xl shadow-md">
           <img
@@ -39,6 +45,23 @@ async function PageContent({
           className="prose max-w-none text-[#0c101a]"
           dangerouslySetInnerHTML={{ __html: contentHtml }}
         />
+      )}
+
+      {/* Blocco pulsante PDF specifico per la pagina Safeguarding */}
+      {slug === "safeguarding" && (
+        <div className="flex flex-col items-center space-y-6 pt-2 text-center">
+          <h2 className="max-w-xl text-2xl font-extrabold leading-snug text-[#172554] md:text-3xl">
+            Leggi Il Testo Integrale Sottoscritto Dall&apos;Atletica Cairo
+          </h2>
+          <a
+            href="/documents/SAFEGUARDING.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block rounded-lg bg-[#172554] px-8 py-4 text-sm font-bold uppercase tracking-wider text-amber-400 shadow-md transition hover:bg-blue-900 hover:shadow-lg md:text-base"
+          >
+            IL TESTO INTEGRALE SAFEGUARDING
+          </a>
+        </div>
       )}
 
       {slug === "contatti" && (
