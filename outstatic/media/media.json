@@ -1,6 +1,6 @@
 {
-  "commit": "03560c2a2b88990965e99c170b3dc440088920cb",
-  "generated": "2026-12-07T14:37:35.633Z",
+  "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+  "generated": "2026-12-07T15:57:29.058Z",
   "media": [
     {
       "__outstatic": {
@@ -11,6 +11,30 @@
       "alt": "",
       "filename": "5x1000.webp",
       "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "1074198116",
+        "path": "public/images/alice_varaldo-k0MT.webp"
+      },
+      "alt": "",
+      "filename": "alice_varaldo-k0MT.webp",
+      "publishedAt": "2026-12-07T15:57:00.584Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "2134698787",
+        "path": "public/images/bertuzzo-flavio-225x300-1-UwOT.webp"
+      },
+      "alt": "",
+      "filename": "bertuzzo-flavio-225x300-1-UwOT.webp",
+      "publishedAt": "2026-12-07T15:57:29.057Z",
       "source": "images",
       "type": "image"
     },
@@ -40,6 +64,54 @@
     },
     {
       "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "1449774757",
+        "path": "public/images/brigadoi-221x300-1-Q2Nj.webp"
+      },
+      "alt": "",
+      "filename": "brigadoi-221x300-1-Q2Nj.webp",
+      "publishedAt": "2026-12-07T15:57:00.579Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "1644743595",
+        "path": "public/images/canaparo-m.l-k4Mj.webp"
+      },
+      "alt": "",
+      "filename": "canaparo-m.l-k4Mj.webp",
+      "publishedAt": "2026-12-07T15:57:00.581Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "698619977",
+        "path": "public/images/caviglia-gloria-11-208x300-1-I4NT.webp"
+      },
+      "alt": "",
+      "filename": "caviglia-gloria-11-208x300-1-I4NT.webp",
+      "publishedAt": "2026-12-07T15:57:00.582Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "698619977",
+        "path": "public/images/caviglia-gloria-11-208x300-1-kyNT.webp"
+      },
+      "alt": "",
+      "filename": "caviglia-gloria-11-208x300-1-kyNT.webp",
+      "publishedAt": "2026-12-07T15:57:29.057Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
         "commit": "",
         "hash": "1564282131",
         "path": "public/images/cena_di_natale-1087x1536-UwMj.jpeg"
@@ -47,6 +119,66 @@
       "alt": "",
       "filename": "cena_di_natale-1087x1536-UwMj.jpeg",
       "publishedAt": "2026-12-06T13:42:49.910Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "3092947069",
+        "path": "public/images/dott_roberto_rodino-Y0Nz.webp"
+      },
+      "alt": "",
+      "filename": "dott_roberto_rodino-Y0Nz.webp",
+      "publishedAt": "2026-12-07T15:57:29.058Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "2022136975",
+        "path": "public/images/ferraro-258x300-1-I0NT.webp"
+      },
+      "alt": "",
+      "filename": "ferraro-258x300-1-I0NT.webp",
+      "publishedAt": "2026-12-07T15:57:00.581Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "2022136975",
+        "path": "public/images/ferraro-258x300-1-k2OD.webp"
+      },
+      "alt": "",
+      "filename": "ferraro-258x300-1-k2OD.webp",
+      "publishedAt": "2026-12-07T15:57:29.057Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "2422166584",
+        "path": "public/images/ferro-236x300-1-U3Nz.webp"
+      },
+      "alt": "",
+      "filename": "ferro-236x300-1-U3Nz.webp",
+      "publishedAt": "2026-12-07T15:57:29.057Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "1363445356",
+        "path": "public/images/fiordaliso-scaled-1-218x300-1-c2Mz.webp"
+      },
+      "alt": "",
+      "filename": "fiordaliso-scaled-1-218x300-1-c2Mz.webp",
+      "publishedAt": "2026-12-07T15:57:00.580Z",
       "source": "images",
       "type": "image"
     },
@@ -100,6 +232,90 @@
     },
     {
       "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "3776210782",
+        "path": "public/images/marco_petenzi-k3OT.webp"
+      },
+      "alt": "",
+      "filename": "marco_petenzi-k3OT.webp",
+      "publishedAt": "2026-12-07T15:57:00.588Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "1550384247",
+        "path": "public/images/mariniello-vincenzo-I3Nj.webp"
+      },
+      "alt": "",
+      "filename": "mariniello-vincenzo-I3Nj.webp",
+      "publishedAt": "2026-12-07T15:57:29.058Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "4d27ff9af5a9830c2caa829beebc3a4a7a06fc7d",
+        "hash": "4175473509",
+        "path": "public/images/matteo_refrigerato-AzMz.webp"
+      },
+      "alt": "",
+      "filename": "matteo_refrigerato-AzMz.webp",
+      "publishedAt": "2026-12-07T15:57:11.206Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "1582564183",
+        "path": "public/images/meinero-AzNj.webp"
+      },
+      "alt": "",
+      "filename": "meinero-AzNj.webp",
+      "publishedAt": "2026-12-07T15:57:29.057Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "1018714380",
+        "path": "public/images/paula_amendola-EyMT.webp"
+      },
+      "alt": "",
+      "filename": "paula_amendola-EyMT.webp",
+      "publishedAt": "2026-12-07T15:57:00.587Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "3892008086",
+        "path": "public/images/rivera-nuova1-225x300-1-AzMj.webp"
+      },
+      "alt": "",
+      "filename": "rivera-nuova1-225x300-1-AzMj.webp",
+      "publishedAt": "2026-12-07T15:57:00.582Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
+        "hash": "3892008086",
+        "path": "public/images/rivera-nuova1-225x300-1-kzNz.webp"
+      },
+      "alt": "",
+      "filename": "rivera-nuova1-225x300-1-kzNz.webp",
+      "publishedAt": "2026-12-07T15:57:29.057Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
         "commit": "",
         "hash": "3847287278",
         "path": "public/images/runwalk2026-768x1086-kzNT.webp"
@@ -119,6 +335,18 @@
       "alt": "",
       "filename": "safety-kyND.webp",
       "publishedAt": "2026-12-06T19:22:45.502Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
+        "hash": "2555535993",
+        "path": "public/images/valerio_brignone-k3Nj.webp"
+      },
+      "alt": "",
+      "filename": "valerio_brignone-k3Nj.webp",
+      "publishedAt": "2026-12-07T15:57:00.585Z",
       "source": "images",
       "type": "image"
     }

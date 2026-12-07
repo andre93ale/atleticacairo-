@@ -1,0 +1,34 @@
+{
+  "title": "team",
+  "type": "object",
+  "properties": {
+    "ruolo": {
+      "title": "ruolo",
+      "description": "",
+      "required": false,
+      "fieldType": "String",
+      "dataType": "string"
+    },
+    "ordine": {
+      "title": "ordine",
+      "description": "",
+      "required": false,
+      "fieldType": "Number",
+      "dataType": "number"
+    },
+    "gruppo": {
+      "title": "gruppo",
+      "description": "",
+      "required": false,
+      "fieldType": "String",
+      "dataType": "string"
+    },
+    "coverImage": {
+      "title": "coverImage",
+      "description": "",
+      "required": false,
+      "fieldType": "Image",
+      "dataType": "image"
+    }
+  }
+}

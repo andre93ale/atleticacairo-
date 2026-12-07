@@ -1,6 +1,6 @@
 {
-  "commit": "ae2d77a15a9f654841d25288427aaecdcfeae9a9",
-  "generated": "2026-12-07T15:41:52.389Z",
+  "commit": "506ebfbe3c6a59a6a8f756a7d1c34496c57059fe",
+  "generated": "2026-12-07T16:39:55.972Z",
   "metadata": [
     {
       "__outstatic": {
@@ -72,25 +72,6 @@
     },
     {
       "__outstatic": {
-        "commit": "22a102ee5353d04f1066c42b1e8cf9f8151067d9",
-        "hash": "1315597209",
-        "path": "outstatic/content/pagine/chi-siamo.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "pagine",
-      "coverImage": "/images/bg_group-scaled-QwMD.webp",
-      "mostraInMenu": "si",
-      "ordine": 1,
-      "publishedAt": "2026-12-06T17:38:21.677Z",
-      "slug": "chi-siamo",
-      "status": "published",
-      "title": "Chi siamo"
-    },
-    {
-      "__outstatic": {
         "commit": "78ada4043e5004de46a00ff297b282293162c2dd",
         "hash": "1744076816",
         "path": "outstatic/content/pagine/atleti.md"
@@ -143,6 +124,350 @@
       "slug": "safeguarding",
       "status": "published",
       "title": "Safeguarding"
+    },
+    {
+      "__outstatic": {
+        "commit": "091fbac2863383e4e96e9aa126f0fb9d8308a57a",
+        "hash": "2685429327",
+        "path": "outstatic/content/pagine/chi-siamo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "coverImage": "/images/bg_group-scaled-QwMD.webp",
+      "mostraInMenu": "no",
+      "ordine": 1,
+      "publishedAt": "2026-12-06T17:38:21.677Z",
+      "slug": "chi-siamo",
+      "status": "published",
+      "title": "Chi siamo"
+    },
+    {
+      "__outstatic": {
+        "commit": "c6835d4c0a25d062ef99ba562afd38db83ae7a32",
+        "hash": "2619386794",
+        "path": "outstatic/content/pagine/dirigenza-e-allenatori.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-07T16:03:29.235Z",
+      "slug": "dirigenza-e-allenatori",
+      "status": "published",
+      "title": "Dirigenza e Allenatori"
+    },
+    {
+      "__outstatic": {
+        "commit": "d634677308f2c1311fff508f42f024bcc56220c8",
+        "hash": "1449347257",
+        "path": "outstatic/content/team/mariniello-vincenzo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/mariniello-vincenzo-I3Nj.webp",
+      "gruppo": "dirigenza",
+      "ordine": 1,
+      "publishedAt": "2026-12-07T16:17:37.798Z",
+      "ruolo": "Presidente",
+      "slug": "mariniello-vincenzo",
+      "status": "published",
+      "title": "Mariniello Vincenzo"
+    },
+    {
+      "__outstatic": {
+        "commit": "d105ded95dbce9248fb88632bad52b0b7511e65d",
+        "hash": "2270566364",
+        "path": "outstatic/content/team/barbara-meinero.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/meinero-AzNj.webp",
+      "gruppo": "dirigenza",
+      "ordine": 4,
+      "publishedAt": "2026-12-07T16:21:26.782Z",
+      "ruolo": "Consigliere",
+      "slug": "barbara-meinero",
+      "status": "published",
+      "title": "Barbara Meinero"
+    },
+    {
+      "__outstatic": {
+        "commit": "b49e9dfd7e4476765b1503ead8e860102f3fcc04",
+        "hash": "3289020225",
+        "path": "outstatic/content/team/flavio-bertuzzo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/bertuzzo-flavio-225x300-1-UwOT.webp",
+      "gruppo": "dirigenza",
+      "ordine": 6,
+      "publishedAt": "2026-12-07T16:23:41.949Z",
+      "ruolo": "Consigliere",
+      "slug": "flavio-bertuzzo",
+      "status": "published",
+      "title": "Flavio Bertuzzo"
+    },
+    {
+      "__outstatic": {
+        "commit": "7a97e47309bddd22e2a99d95a019aab48d2b04cd",
+        "hash": "4015652206",
+        "path": "outstatic/content/team/giuseppe-ferro.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/ferro-236x300-1-U3Nz.webp",
+      "gruppo": "dirigenza",
+      "ordine": 4,
+      "publishedAt": "2026-12-07T16:24:48.135Z",
+      "ruolo": "Consigliere",
+      "slug": "giuseppe-ferro",
+      "status": "published",
+      "title": "Giuseppe Ferro"
+    },
+    {
+      "__outstatic": {
+        "commit": "5577012d615e8d81b3577506021f74cf63751efe",
+        "hash": "437999896",
+        "path": "outstatic/content/team/dott-roberto-rodino.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/dott_roberto_rodino-Y0Nz.webp",
+      "gruppo": "dirigenza",
+      "ordine": 5,
+      "publishedAt": "2026-12-07T16:26:02.720Z",
+      "ruolo": "Medico Ufficiale",
+      "slug": "dott-roberto-rodino",
+      "status": "published",
+      "title": "Dott. Roberto Rodino"
+    },
+    {
+      "__outstatic": {
+        "commit": "f6c7fdee75bf2896b22f9a0d61e4cbb75728133e",
+        "hash": "1367915825",
+        "path": "outstatic/content/team/luciano-brigadoi.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/brigadoi-221x300-1-Q2Nj.webp",
+      "gruppo": "allenatori",
+      "ordine": 9,
+      "publishedAt": "2026-12-07T16:28:28.740Z",
+      "slug": "luciano-brigadoi",
+      "status": "published",
+      "title": "Luciano Brigadoi"
+    },
+    {
+      "__outstatic": {
+        "commit": "648d3a31a3af4065798238539eb0e719a681fcd4",
+        "hash": "287536227",
+        "path": "outstatic/content/team/gianni-fiordaliso.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/fiordaliso-scaled-1-218x300-1-c2Mz.webp",
+      "gruppo": "allenatori",
+      "ordine": 10,
+      "publishedAt": "2026-12-07T16:30:36.130Z",
+      "slug": "gianni-fiordaliso",
+      "status": "published",
+      "title": "Gianni Fiordaliso"
+    },
+    {
+      "__outstatic": {
+        "commit": "7136f2f12a3ed329eaef364244909f8ddcf8f659",
+        "hash": "2706337803",
+        "path": "outstatic/content/team/maria-laura-canaparo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/canaparo-m.l-k4Mj.webp",
+      "gruppo": "allenatori",
+      "ordine": 11,
+      "publishedAt": "2026-12-07T16:31:48.318Z",
+      "slug": "maria-laura-canaparo",
+      "status": "published",
+      "title": "Maria Laura Canaparo"
+    },
+    {
+      "__outstatic": {
+        "commit": "3a8af4baccc6e66d9c3140be079164216d0bd619",
+        "hash": "538361513",
+        "path": "outstatic/content/team/silvia-ferraro.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/ferraro-258x300-1-k2OD.webp",
+      "gruppo": "allenatori",
+      "ordine": 12,
+      "publishedAt": "2026-12-07T16:32:53.617Z",
+      "slug": "silvia-ferraro",
+      "status": "published",
+      "title": "Silvia Ferraro"
+    },
+    {
+      "__outstatic": {
+        "commit": "de3f74adca8907b43c36f01f79150de3a8736ace",
+        "hash": "2771386412",
+        "path": "outstatic/content/team/gloria-caviglia.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/caviglia-gloria-11-208x300-1-kyNT.webp",
+      "gruppo": "allenatori",
+      "ordine": 13,
+      "publishedAt": "2026-12-07T16:33:56.241Z",
+      "slug": "gloria-caviglia",
+      "status": "published",
+      "title": "Gloria Caviglia"
+    },
+    {
+      "__outstatic": {
+        "commit": "b0b991d14da4b84c94a1f654adbd9353e0e255fb",
+        "hash": "3602595389",
+        "path": "outstatic/content/team/clara-rivera.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/rivera-nuova1-225x300-1-kzNz.webp",
+      "gruppo": "allenatori",
+      "ordine": 14,
+      "publishedAt": "2026-12-07T16:35:03.278Z",
+      "slug": "clara-rivera",
+      "status": "published",
+      "title": "Clara Rivera"
+    },
+    {
+      "__outstatic": {
+        "commit": "1f25bd80867ee0c862c3b26b1157af0f6ae06812",
+        "hash": "2819067245",
+        "path": "outstatic/content/team/alice-varaldo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/alice_varaldo-k0MT.webp",
+      "gruppo": "allenatori",
+      "ordine": 15,
+      "publishedAt": "2026-12-07T16:35:50.836Z",
+      "slug": "alice-varaldo",
+      "status": "published",
+      "title": "Alice Varaldo"
+    },
+    {
+      "__outstatic": {
+        "commit": "2ad83e8236d06210448b0b40088d275db8890acc",
+        "hash": "1496146171",
+        "path": "outstatic/content/team/brignone-valerio.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/valerio_brignone-k3Nj.webp",
+      "gruppo": "allenatori",
+      "ordine": 16,
+      "publishedAt": "2026-12-07T16:36:48.560Z",
+      "slug": "brignone-valerio",
+      "status": "published",
+      "title": "Brignone Valerio"
+    },
+    {
+      "__outstatic": {
+        "commit": "a7b66dff016a4ad78495c0d523b268dfdc3247ec",
+        "hash": "861014808",
+        "path": "outstatic/content/team/paula-amendola.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/paula_amendola-EyMT.webp",
+      "gruppo": "allenatori",
+      "ordine": 16,
+      "publishedAt": "2026-12-07T16:37:45.896Z",
+      "slug": "paula-amendola",
+      "status": "published",
+      "title": "Paula Amendola"
+    },
+    {
+      "__outstatic": {
+        "commit": "a2f8ac13bd18e6083b950c3b9e7f99001f57767c",
+        "hash": "2900115248",
+        "path": "outstatic/content/team/marco-petenzi.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/marco_petenzi-k3OT.webp",
+      "gruppo": "allenatori",
+      "ordine": 18,
+      "publishedAt": "2026-12-07T16:38:38.359Z",
+      "slug": "marco-petenzi",
+      "status": "published",
+      "title": "Marco Petenzi"
+    },
+    {
+      "__outstatic": {
+        "commit": "506ebfbe3c6a59a6a8f756a7d1c34496c57059fe",
+        "hash": "4126742253",
+        "path": "outstatic/content/team/matteo-refrigerato.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/matteo_refrigerato-AzMz.webp",
+      "gruppo": "allenatori",
+      "ordine": 19,
+      "publishedAt": "2026-12-07T16:39:26.357Z",
+      "slug": "matteo-refrigerato",
+      "status": "published",
+      "title": "Matteo Refrigerato"
     }
   ]
 }
