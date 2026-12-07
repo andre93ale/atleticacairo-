@@ -1,6 +1,6 @@
 {
-  "commit": "96acae131654c306fef5a6c058f26f34b08aba2f",
-  "generated": "2026-12-07T16:21:08.428Z",
+  "commit": "d105ded95dbce9248fb88632bad52b0b7511e65d",
+  "generated": "2026-12-07T16:22:19.184Z",
   "metadata": [
     {
       "__outstatic": {
@@ -219,6 +219,26 @@
       "slug": "gloria-caviglia",
       "status": "published",
       "title": "Gloria Caviglia"
+    },
+    {
+      "__outstatic": {
+        "commit": "d105ded95dbce9248fb88632bad52b0b7511e65d",
+        "hash": "2270566364",
+        "path": "outstatic/content/team/barbara-meinero.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/meinero-AzNj.webp",
+      "gruppo": "dirigenza",
+      "ordine": 4,
+      "publishedAt": "2026-12-07T16:21:26.782Z",
+      "ruolo": "Consigliere",
+      "slug": "barbara-meinero",
+      "status": "published",
+      "title": "Barbara Meinero"
     }
   ]
 }
