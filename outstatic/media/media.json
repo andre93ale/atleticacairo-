@@ -1,6 +1,6 @@
 {
-  "commit": "8330b051202ffde75da6ea27d6f5b7ece50887a7",
-  "generated": "2026-12-07T15:57:00.588Z",
+  "commit": "4d27ff9af5a9830c2caa829beebc3a4a7a06fc7d",
+  "generated": "2026-12-07T15:57:11.206Z",
   "media": [
     {
       "__outstatic": {
@@ -179,6 +179,18 @@
       "alt": "",
       "filename": "marco_petenzi-k3OT.webp",
       "publishedAt": "2026-12-07T15:57:00.588Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "4d27ff9af5a9830c2caa829beebc3a4a7a06fc7d",
+        "hash": "4175473509",
+        "path": "public/images/matteo_refrigerato-AzMz.webp"
+      },
+      "alt": "",
+      "filename": "matteo_refrigerato-AzMz.webp",
+      "publishedAt": "2026-12-07T15:57:11.206Z",
       "source": "images",
       "type": "image"
     },
