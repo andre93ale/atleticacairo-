@@ -8,6 +8,13 @@
       "required": false,
       "fieldType": "String",
       "dataType": "string"
+    },
+    "ruolo": {
+      "title": "ruolo",
+      "description": "",
+      "required": false,
+      "fieldType": "String",
+      "dataType": "string"
     }
   }
 }
