@@ -1,6 +1,6 @@
 {
-  "commit": "78d59fccdbb0fb1aeb00a156d804fc7c6492e42f",
-  "generated": "2026-12-07T17:12:40.734Z",
+  "commit": "34b19620c25070193c48bffbcc412106e9f973d5",
+  "generated": "2026-12-07T17:18:02.476Z",
   "metadata": [
     {
       "__outstatic": {
@@ -453,8 +453,8 @@
     },
     {
       "__outstatic": {
-        "commit": "78d59fccdbb0fb1aeb00a156d804fc7c6492e42f",
-        "hash": "3786587210",
+        "commit": "34b19620c25070193c48bffbcc412106e9f973d5",
+        "hash": "1383671983",
         "path": "outstatic/content/team/gloria-caviglia.md"
       },
       "author": {
@@ -466,6 +466,7 @@
       "gruppo": "dirigenza, allenatori",
       "ordine": 3,
       "publishedAt": "2026-12-07T16:33:56.241Z",
+      "ruolo": "Segretaria",
       "slug": "gloria-caviglia",
       "status": "published",
       "title": "Gloria Caviglia"
