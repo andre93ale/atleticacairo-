@@ -1,6 +1,6 @@
 {
-  "commit": "d634677308f2c1311fff508f42f024bcc56220c8",
-  "generated": "2026-12-07T16:19:05.465Z",
+  "commit": "b9202b8323b1ce55345f1d43f4a93ccca14f11aa",
+  "generated": "2026-12-07T16:20:14.880Z",
   "metadata": [
     {
       "__outstatic": {
@@ -179,6 +179,26 @@
       "slug": "mariniello-vincenzo",
       "status": "published",
       "title": "Mariniello Vincenzo"
+    },
+    {
+      "__outstatic": {
+        "commit": "b9202b8323b1ce55345f1d43f4a93ccca14f11aa",
+        "hash": "36141040",
+        "path": "outstatic/content/team/silvia-ferraro.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/ferraro-258x300-1-k2OD.webp",
+      "gruppo": "dirigenza",
+      "ordine": 0,
+      "publishedAt": "2026-12-07T16:19:20.583Z",
+      "ruolo": "Vice Presidente",
+      "slug": "silvia-ferraro",
+      "status": "published",
+      "title": "Silvia Ferraro"
     }
   ]
 }
