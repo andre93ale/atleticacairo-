@@ -1,6 +1,6 @@
 {
-  "commit": "3a8af4baccc6e66d9c3140be079164216d0bd619",
-  "generated": "2026-12-07T16:33:46.764Z",
+  "commit": "de3f74adca8907b43c36f01f79150de3a8736ace",
+  "generated": "2026-12-07T16:34:39.531Z",
   "metadata": [
     {
       "__outstatic": {
@@ -182,26 +182,6 @@
     },
     {
       "__outstatic": {
-        "commit": "96acae131654c306fef5a6c058f26f34b08aba2f",
-        "hash": "3121076951",
-        "path": "outstatic/content/team/gloria-caviglia.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "team",
-      "coverImage": "/images/caviglia-gloria-11-208x300-1-kyNT.webp",
-      "gruppo": "dirigenza",
-      "ordine": 2,
-      "publishedAt": "2026-12-07T16:20:25.160Z",
-      "ruolo": "Segreteria",
-      "slug": "gloria-caviglia",
-      "status": "published",
-      "title": "Gloria Caviglia"
-    },
-    {
-      "__outstatic": {
         "commit": "d105ded95dbce9248fb88632bad52b0b7511e65d",
         "hash": "2270566364",
         "path": "outstatic/content/team/barbara-meinero.md"
@@ -375,6 +355,25 @@
       "slug": "silvia-ferraro",
       "status": "published",
       "title": "Silvia Ferraro"
+    },
+    {
+      "__outstatic": {
+        "commit": "de3f74adca8907b43c36f01f79150de3a8736ace",
+        "hash": "2771386412",
+        "path": "outstatic/content/team/gloria-caviglia.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/caviglia-gloria-11-208x300-1-kyNT.webp",
+      "gruppo": "allenatori",
+      "ordine": 13,
+      "publishedAt": "2026-12-07T16:33:56.241Z",
+      "slug": "gloria-caviglia",
+      "status": "published",
+      "title": "Gloria Caviglia"
     }
   ]
 }
