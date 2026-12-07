@@ -1,6 +1,6 @@
 {
-  "commit": "419d7d13f6cf88dc6f4c64ac92491c53af4ce061",
-  "generated": "2026-12-06T19:22:45.502Z",
+  "commit": "d8da6f65912ea61104052a389cbe8e01b527893a",
+  "generated": "2026-12-07T14:08:36.869Z",
   "media": [
     {
       "__outstatic": {
@@ -59,6 +59,18 @@
       "alt": "",
       "filename": "iscrizioni2026-1152x1536-U4Mj.webp",
       "publishedAt": "2026-12-06T13:54:01.026Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "d8da6f65912ea61104052a389cbe8e01b527893a",
+        "hash": "1992595555",
+        "path": "public/images/iva3136-2-U1MD.webp"
+      },
+      "alt": "",
+      "filename": "iva3136-2-U1MD.webp",
+      "publishedAt": "2026-12-07T14:08:36.869Z",
       "source": "images",
       "type": "image"
     },
