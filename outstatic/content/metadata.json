@@ -1,6 +1,6 @@
 {
-  "commit": "b9202b8323b1ce55345f1d43f4a93ccca14f11aa",
-  "generated": "2026-12-07T16:20:14.880Z",
+  "commit": "96acae131654c306fef5a6c058f26f34b08aba2f",
+  "generated": "2026-12-07T16:21:08.428Z",
   "metadata": [
     {
       "__outstatic": {
@@ -199,6 +199,26 @@
       "slug": "silvia-ferraro",
       "status": "published",
       "title": "Silvia Ferraro"
+    },
+    {
+      "__outstatic": {
+        "commit": "96acae131654c306fef5a6c058f26f34b08aba2f",
+        "hash": "3121076951",
+        "path": "outstatic/content/team/gloria-caviglia.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/caviglia-gloria-11-208x300-1-kyNT.webp",
+      "gruppo": "dirigenza",
+      "ordine": 2,
+      "publishedAt": "2026-12-07T16:20:25.160Z",
+      "ruolo": "Segreteria",
+      "slug": "gloria-caviglia",
+      "status": "published",
+      "title": "Gloria Caviglia"
     }
   ]
 }
