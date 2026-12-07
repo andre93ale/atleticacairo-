@@ -9,5 +9,6 @@ slug: clara-rivera
 ordine: 5
 gruppo: dirigenza, allenatori
 coverImage: /images/rivera-nuova1-225x300-1-kzNz.webp
+ruolo: Consigliere
 ---
 

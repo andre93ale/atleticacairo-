@@ -9,5 +9,6 @@ slug: gloria-caviglia
 ordine: 3
 gruppo: dirigenza, allenatori
 coverImage: /images/caviglia-gloria-11-208x300-1-kyNT.webp
+ruolo: Segretaria
 ---
 

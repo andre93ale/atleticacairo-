@@ -9,6 +9,6 @@ slug: silvia-ferraro
 ordine: 2
 gruppo: dirigenza, allenatori
 coverImage: /images/ferraro-258x300-1-k2OD.webp
-ruolo: dirigenza, allenatori
+ruolo: Vice Presidente
 ---
 
