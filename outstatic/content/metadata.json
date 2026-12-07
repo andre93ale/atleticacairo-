@@ -1,6 +1,6 @@
 {
-  "commit": "c6835d4c0a25d062ef99ba562afd38db83ae7a32",
-  "generated": "2026-12-07T16:03:54.507Z",
+  "commit": "d634677308f2c1311fff508f42f024bcc56220c8",
+  "generated": "2026-12-07T16:19:05.465Z",
   "metadata": [
     {
       "__outstatic": {
@@ -159,6 +159,26 @@
       "slug": "dirigenza-e-allenatori",
       "status": "published",
       "title": "Dirigenza e Allenatori"
+    },
+    {
+      "__outstatic": {
+        "commit": "d634677308f2c1311fff508f42f024bcc56220c8",
+        "hash": "1449347257",
+        "path": "outstatic/content/team/mariniello-vincenzo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/mariniello-vincenzo-I3Nj.webp",
+      "gruppo": "dirigenza",
+      "ordine": 1,
+      "publishedAt": "2026-12-07T16:17:37.798Z",
+      "ruolo": "Presidente",
+      "slug": "mariniello-vincenzo",
+      "status": "published",
+      "title": "Mariniello Vincenzo"
     }
   ]
 }
