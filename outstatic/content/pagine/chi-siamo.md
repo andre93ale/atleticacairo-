@@ -7,7 +7,7 @@ author:
   picture: https://avatars.githubusercontent.com/u/9781904?v=4
 slug: chi-siamo
 ordine: 1
-mostraInMenu: si
+mostraInMenu: no
 coverImage: /images/bg_group-scaled-QwMD.webp
 ---
 

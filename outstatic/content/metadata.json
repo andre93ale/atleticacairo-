@@ -1,6 +1,6 @@
 {
-  "commit": "ae2d77a15a9f654841d25288427aaecdcfeae9a9",
-  "generated": "2026-12-07T15:41:52.389Z",
+  "commit": "091fbac2863383e4e96e9aa126f0fb9d8308a57a",
+  "generated": "2026-12-07T16:03:05.558Z",
   "metadata": [
     {
       "__outstatic": {
@@ -72,25 +72,6 @@
     },
     {
       "__outstatic": {
-        "commit": "22a102ee5353d04f1066c42b1e8cf9f8151067d9",
-        "hash": "1315597209",
-        "path": "outstatic/content/pagine/chi-siamo.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "pagine",
-      "coverImage": "/images/bg_group-scaled-QwMD.webp",
-      "mostraInMenu": "si",
-      "ordine": 1,
-      "publishedAt": "2026-12-06T17:38:21.677Z",
-      "slug": "chi-siamo",
-      "status": "published",
-      "title": "Chi siamo"
-    },
-    {
-      "__outstatic": {
         "commit": "78ada4043e5004de46a00ff297b282293162c2dd",
         "hash": "1744076816",
         "path": "outstatic/content/pagine/atleti.md"
@@ -143,6 +124,25 @@
       "slug": "safeguarding",
       "status": "published",
       "title": "Safeguarding"
+    },
+    {
+      "__outstatic": {
+        "commit": "091fbac2863383e4e96e9aa126f0fb9d8308a57a",
+        "hash": "2685429327",
+        "path": "outstatic/content/pagine/chi-siamo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "coverImage": "/images/bg_group-scaled-QwMD.webp",
+      "mostraInMenu": "no",
+      "ordine": 1,
+      "publishedAt": "2026-12-06T17:38:21.677Z",
+      "slug": "chi-siamo",
+      "status": "published",
+      "title": "Chi siamo"
     }
   ]
 }
