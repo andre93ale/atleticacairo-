@@ -1,6 +1,6 @@
 {
-  "commit": "34b19620c25070193c48bffbcc412106e9f973d5",
-  "generated": "2026-12-07T17:18:02.476Z",
+  "commit": "0fe6d279f67fef9fcaaf5bf872610c7e787058cc",
+  "generated": "2026-12-07T17:19:29.431Z",
   "metadata": [
     {
       "__outstatic": {
@@ -414,26 +414,6 @@
     },
     {
       "__outstatic": {
-        "commit": "c2ee0f497a0fa27ab1e94e933fc929f1678c0052",
-        "hash": "3167271934",
-        "path": "outstatic/content/team/silvia-ferraro.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "team",
-      "coverImage": "/images/ferraro-258x300-1-k2OD.webp",
-      "gruppo": "dirigenza, allenatori",
-      "ordine": 2,
-      "publishedAt": "2026-12-07T16:32:53.617Z",
-      "ruolo": "dirigenza, allenatori",
-      "slug": "silvia-ferraro",
-      "status": "published",
-      "title": "Silvia Ferraro"
-    },
-    {
-      "__outstatic": {
         "commit": "3b001c79ffb172940237a63646451490caacb69c",
         "hash": "531661013",
         "path": "outstatic/content/team/clara-rivera.md"
@@ -470,6 +450,26 @@
       "slug": "gloria-caviglia",
       "status": "published",
       "title": "Gloria Caviglia"
+    },
+    {
+      "__outstatic": {
+        "commit": "0fe6d279f67fef9fcaaf5bf872610c7e787058cc",
+        "hash": "843733756",
+        "path": "outstatic/content/team/silvia-ferraro.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/ferraro-258x300-1-k2OD.webp",
+      "gruppo": "dirigenza, allenatori",
+      "ordine": 2,
+      "publishedAt": "2026-12-07T16:32:53.617Z",
+      "ruolo": "Vice Presidente",
+      "slug": "silvia-ferraro",
+      "status": "published",
+      "title": "Silvia Ferraro"
     }
   ]
 }
