@@ -48,7 +48,9 @@ export default async function SitoLayout({
       label: "Le Nostre Origini",
       children: [
         { href: "/chi-siamo", label: "Chi siamo" },
+        { href: "/statuto", label: "Statuto" },
         { href: "/dirigenza-e-allenatori", label: "Dirigenza e Allenatori" },
+        { href: "/speciale-45", label: "Speciale 45°" },
       ],
     },
     ...dynamicLinks,

@@ -1,6 +1,9 @@
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getPageBySlug, getTeamMembers, markdownToHtml } from "@/lib/outstatic";
+import fs from "fs";
+import path from "path";
+import PhotoGallery from "@/components/PhotoGallery";
 
 async function TeamSection() {
   const members = await getTeamMembers();
@@ -119,12 +122,9 @@ async function TeamSection() {
                     Nessuna foto
                   </div>
                 )}
-
-                {coach.ruolo && (
-                  <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    {coach.ruolo}
-                  </p>
-                )}
+                <h3 className="mt-4 text-lg font-bold text-blue-950">
+                  {coach.title}
+                </h3>
               </div>
             ))}
           </div>
@@ -148,16 +148,30 @@ async function PageContent({
 
   const contentHtml = page.content ? await markdownToHtml(page.content) : "";
 
+  let galleryImages: string[] = [];
+  if (slug === "speciale-45") {
+    const galleryDir = path.join(process.cwd(), "public", "images", "cena2025");
+    if (fs.existsSync(galleryDir)) {
+      galleryImages = fs
+        .readdirSync(galleryDir)
+        .filter((file) => /\.(webp|jpe?g|png)$/i.test(file))
+        .sort()
+        .map((file) => `/images/cena2025/${file}`);
+    }
+  }
+
   return (
     <article className="mx-auto max-w-5xl space-y-8 px-4 py-8">
       <header
         className={`space-y-4 border-b border-slate-200 pb-6 ${
-          slug === "safeguarding" || slug === "dirigenza-e-allenatori"
+          slug === "safeguarding" ||
+          slug === "dirigenza-e-allenatori" ||
+          slug === "statuto"
             ? "text-center"
             : ""
         }`}
       >
-        <h1 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+        <h1 className="text-3xl font-extrabold text-blue-950 md:text-4xl text-center">
           {page.title}
         </h1>
       </header>
@@ -182,6 +196,8 @@ async function PageContent({
           dangerouslySetInnerHTML={{ __html: contentHtml }}
         />
       )}
+
+      {slug === "speciale-45" && <PhotoGallery images={galleryImages} />}
 
       {/* Blocco automatico Dirigenza e Allenatori */}
       {slug === "dirigenza-e-allenatori" && <TeamSection />}
@@ -238,12 +254,14 @@ async function PageContent({
 
           <div className="overflow-hidden rounded-xl bg-slate-800">
             <iframe
-              title="Mappa Stadio Cesare Brin Cairo Montenotte"
-              src="https://google.com"
-              className="h-64 w-full border-0"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2850.4764937610794!2d8.279875575880425!3d44.402867103623954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d2c32599a42697%3A0xe51ebd77faa7cc63!2sA.S.D.%20Atletica%20Cairo!5e0!3m2!1sit!2sit!4v1796665115313!5m2!1sit!2sit"
+              width="600"
+              height="450"
+              style={{ border: 0 }}
+              allowFullScreen
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
+              referrerPolicy="strict-origin-when-cross-origin"
+            ></iframe>
           </div>
         </section>
       )}
