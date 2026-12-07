@@ -10,9 +10,7 @@ ordine: 3
 mostraInMenu: si
 ---
 
-> 
-
-<img src="/images/safety-kyND.webp" alt="Safeguarding Atletica Cairo" style="max-width: 200px; width: 100%; height: auto; margin: 1.5rem auto; display: block; border-radius: 0.75rem;" />
+> <img src="/images/safety-kyND.webp" alt="Safeguarding Atletica Cairo" style="max-width: 200px; width: 100%; height: auto; margin: 1.5rem auto; display: block; border-radius: 0.75rem;" />
 
 L'A.S.D. Atletica Cairo, in ottemperanza alle vigenti disposizioni di legge, adotta tutte le misure necessarie a contrastare e prevenire ogni abuso, violenza o discriminazione per garantire la protezione dell'integrità fisica e morale dei suoi atleti.
 
