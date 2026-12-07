@@ -1,6 +1,6 @@
 {
-  "commit": "648d3a31a3af4065798238539eb0e719a681fcd4",
-  "generated": "2026-12-07T16:31:22.310Z",
+  "commit": "7136f2f12a3ed329eaef364244909f8ddcf8f659",
+  "generated": "2026-12-07T16:32:28.005Z",
   "metadata": [
     {
       "__outstatic": {
@@ -357,6 +357,25 @@
       "slug": "gianni-fiordaliso",
       "status": "published",
       "title": "Gianni Fiordaliso"
+    },
+    {
+      "__outstatic": {
+        "commit": "7136f2f12a3ed329eaef364244909f8ddcf8f659",
+        "hash": "2706337803",
+        "path": "outstatic/content/team/maria-laura-canaparo.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/canaparo-m.l-k4Mj.webp",
+      "gruppo": "allenatori",
+      "ordine": 11,
+      "publishedAt": "2026-12-07T16:31:48.318Z",
+      "slug": "maria-laura-canaparo",
+      "status": "published",
+      "title": "Maria Laura Canaparo"
     }
   ]
 }
