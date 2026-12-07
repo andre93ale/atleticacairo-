@@ -1,6 +1,6 @@
 {
-  "commit": "2ad83e8236d06210448b0b40088d275db8890acc",
-  "generated": "2026-12-07T16:37:21.350Z",
+  "commit": "a7b66dff016a4ad78495c0d523b268dfdc3247ec",
+  "generated": "2026-12-07T16:38:22.177Z",
   "metadata": [
     {
       "__outstatic": {
@@ -411,6 +411,25 @@
       "slug": "brignone-valerio",
       "status": "published",
       "title": "Brignone Valerio"
+    },
+    {
+      "__outstatic": {
+        "commit": "a7b66dff016a4ad78495c0d523b268dfdc3247ec",
+        "hash": "861014808",
+        "path": "outstatic/content/team/paula-amendola.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/paula_amendola-EyMT.webp",
+      "gruppo": "allenatori",
+      "ordine": 16,
+      "publishedAt": "2026-12-07T16:37:45.896Z",
+      "slug": "paula-amendola",
+      "status": "published",
+      "title": "Paula Amendola"
     }
   ]
 }
