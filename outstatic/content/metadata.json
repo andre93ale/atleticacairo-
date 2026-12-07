@@ -1,6 +1,6 @@
 {
-  "commit": "a2f8ac13bd18e6083b950c3b9e7f99001f57767c",
-  "generated": "2026-12-07T16:39:08.912Z",
+  "commit": "506ebfbe3c6a59a6a8f756a7d1c34496c57059fe",
+  "generated": "2026-12-07T16:39:55.972Z",
   "metadata": [
     {
       "__outstatic": {
@@ -449,6 +449,25 @@
       "slug": "marco-petenzi",
       "status": "published",
       "title": "Marco Petenzi"
+    },
+    {
+      "__outstatic": {
+        "commit": "506ebfbe3c6a59a6a8f756a7d1c34496c57059fe",
+        "hash": "4126742253",
+        "path": "outstatic/content/team/matteo-refrigerato.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/matteo_refrigerato-AzMz.webp",
+      "gruppo": "allenatori",
+      "ordine": 19,
+      "publishedAt": "2026-12-07T16:39:26.357Z",
+      "slug": "matteo-refrigerato",
+      "status": "published",
+      "title": "Matteo Refrigerato"
     }
   ]
 }
