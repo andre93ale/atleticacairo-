@@ -4,6 +4,7 @@ import { getPageBySlug, getTeamMembers, markdownToHtml } from "@/lib/outstatic";
 import fs from "fs";
 import path from "path";
 import PhotoGallery from "@/components/PhotoGallery";
+import CalcoliPercorsi from "@/components/CalcoliPercorsi";
 
 async function TeamSection() {
   const members = await getTeamMembers();
@@ -265,6 +266,8 @@ async function PageContent({
           </div>
         </section>
       )}
+      {/* Blocco automatico Calcolo Passo e Velocità */}
+      {slug === "calcolo-passo-velocita" && <CalcoliPercorsi />}
     </article>
   );
 }
