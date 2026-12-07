@@ -5,11 +5,11 @@ import { getPageBySlug, getTeamMembers, markdownToHtml } from "@/lib/outstatic";
 async function TeamSection() {
   const members = await getTeamMembers();
 
-  const dirigenza = members.filter(
-    (m) => m.gruppo?.toLowerCase().trim() === "dirigenza",
+  const dirigenza = members.filter((m) =>
+    m.gruppo?.toLowerCase().includes("dirigenza"),
   );
-  const allenatori = members.filter(
-    (m) => m.gruppo?.toLowerCase().trim() === "allenatori",
+  const allenatori = members.filter((m) =>
+    m.gruppo?.toLowerCase().includes("allenatori"),
   );
 
   const presidente = dirigenza.find(
@@ -119,9 +119,7 @@ async function TeamSection() {
                     Nessuna foto
                   </div>
                 )}
-                <h3 className="mt-4 text-lg font-bold text-blue-950">
-                  {coach.title}
-                </h3>
+
                 {coach.ruolo && (
                   <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500">
                     {coach.ruolo}
