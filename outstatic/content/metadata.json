@@ -1,6 +1,6 @@
 {
-  "commit": "de3f74adca8907b43c36f01f79150de3a8736ace",
-  "generated": "2026-12-07T16:34:39.531Z",
+  "commit": "b0b991d14da4b84c94a1f654adbd9353e0e255fb",
+  "generated": "2026-12-07T16:35:35.952Z",
   "metadata": [
     {
       "__outstatic": {
@@ -202,26 +202,6 @@
     },
     {
       "__outstatic": {
-        "commit": "ba927648cca64a51b3db83462f8a7ba4d526d87e",
-        "hash": "4032803107",
-        "path": "outstatic/content/team/clara-rivera.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "team",
-      "coverImage": "/images/rivera-nuova1-225x300-1-kzNz.webp",
-      "gruppo": "dirigenza",
-      "ordine": 5,
-      "publishedAt": "2026-12-07T16:22:29.149Z",
-      "ruolo": "Consigliere",
-      "slug": "clara-rivera",
-      "status": "published",
-      "title": "Clara Rivera"
-    },
-    {
-      "__outstatic": {
         "commit": "b49e9dfd7e4476765b1503ead8e860102f3fcc04",
         "hash": "3289020225",
         "path": "outstatic/content/team/flavio-bertuzzo.md"
@@ -374,6 +354,25 @@
       "slug": "gloria-caviglia",
       "status": "published",
       "title": "Gloria Caviglia"
+    },
+    {
+      "__outstatic": {
+        "commit": "b0b991d14da4b84c94a1f654adbd9353e0e255fb",
+        "hash": "3602595389",
+        "path": "outstatic/content/team/clara-rivera.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/rivera-nuova1-225x300-1-kzNz.webp",
+      "gruppo": "allenatori",
+      "ordine": 14,
+      "publishedAt": "2026-12-07T16:35:03.278Z",
+      "slug": "clara-rivera",
+      "status": "published",
+      "title": "Clara Rivera"
     }
   ]
 }
