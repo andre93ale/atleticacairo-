@@ -8,9 +8,7 @@ author:
 slug: statuto
 ---
 
-**Statuto**
-
-**Della Associazione Sportiva Dilettantistica “Atletica Cairo” di Cairo Montenotte**
+**Statuto Della Associazione Sportiva Dilettantistica “Atletica Cairo” di Cairo Montenotte**
 
 **Art. 1 – Denominazione**
 
