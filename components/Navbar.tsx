@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export type NavLink = {
   href: string;
@@ -11,11 +12,27 @@ export type NavLink = {
 
 export default function Navbar({ links }: { links: NavLink[] }) {
   const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const pathname = usePathname();
+
+  const isHome = pathname === "/";
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 40);
+    };
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  // Trasparente e alta solo in cima alla Homepage; fissa con blur altrove
+  const isTransparent = isHome && !isScrolled && !isOpen;
 
   const renderLink = (link: NavLink, mobile = false) => {
     const className = mobile
-      ? "block rounded-md px-3 py-2 hover:bg-blue-800"
-      : "transition hover:text-amber-400";
+      ? "block rounded-md px-3 py-2 hover:bg-blue-800/80"
+      : "transition hover:text-amber-400 drop-shadow-sm";
 
     if (link.isExternal) {
       return (
@@ -43,9 +60,21 @@ export default function Navbar({ links }: { links: NavLink[] }) {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-blue-950 text-white shadow-md">
+    <header
+      className={`z-50 w-full text-white transition-all duration-300 ${
+        isHome ? "fixed top-0 left-0" : "sticky top-0"
+      } ${
+        isTransparent
+          ? "bg-gradient-to-b from-black/60 to-transparent py-2"
+          : "bg-blue-950/85 shadow-lg backdrop-blur-md"
+      }`}
+    >
       <nav className="mx-auto max-w-6xl px-4">
-        <div className="relative flex h-20 items-center justify-end md:justify-between">
+        <div
+          className={`relative flex items-center justify-end transition-all duration-300 md:justify-between ${
+            isTransparent ? "h-24 md:h-28" : "h-20"
+          }`}
+        >
           {/* Logo centrato su mobile, a sinistra su desktop */}
           <Link
             href="/"
@@ -55,7 +84,9 @@ export default function Navbar({ links }: { links: NavLink[] }) {
             <img
               src="/images/logo.webp"
               alt="Logo A.S.D. Atletica Cairo"
-              className="h-14 w-auto object-contain"
+              className={`w-auto object-contain transition-all duration-300 ${
+                isTransparent ? "h-16 md:h-20" : "h-14"
+              }`}
             />
           </Link>
 
@@ -70,7 +101,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
           <button
             type="button"
             onClick={() => setIsOpen(!isOpen)}
-            className="inline-flex items-center justify-center rounded-md p-2 text-blue-100 hover:bg-blue-800 hover:text-white focus:outline-none md:hidden"
+            className="inline-flex items-center justify-center rounded-md p-2 text-blue-100 hover:bg-blue-800/70 hover:text-white focus:outline-none md:hidden"
             aria-label="Apri menu principale"
             aria-expanded={isOpen}
           >
@@ -108,7 +139,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
 
         {/* Menu Mobile */}
         {isOpen && (
-          <div className="border-t border-blue-900 pb-4 pt-2 md:hidden">
+          <div className="border-t border-white/15 pb-4 pt-2 md:hidden">
             <ul className="flex flex-col space-y-2 text-lg font-medium">
               {links.map((link) => (
                 <li key={link.href}>{renderLink(link, true)}</li>

@@ -9,13 +9,13 @@ export default async function HomePage() {
 
   return (
     <div className="space-y-16">
-      {/* 1. HERO BANNER (Larghezza piena edge-to-edge) */}
-      <section className="relative left-1/2 -mt-8 w-screen -translate-x-1/2 overflow-hidden bg-blue-950 py-16 text-white shadow-xl md:py-24">
+      {/* 1. HERO BANNER (Larghezza piena edge-to-edge sotto l'header trasparente) */}
+      <section className="relative left-1/2 -mt-8 w-screen -translate-x-1/2 overflow-hidden bg-blue-950 pt-36 pb-20 text-white shadow-xl md:pt-44 md:pb-28">
         {homePage?.coverImage && (
           <img
             src={homePage.coverImage}
             alt="Atletica Cairo"
-            className="absolute inset-0 h-full w-full object-cover opacity-30"
+            className="absolute inset-0 h-full w-full object-cover opacity-55"
           />
         )}
         <div className="relative z-10 mx-auto max-w-6xl px-4">
@@ -50,7 +50,7 @@ export default async function HomePage() {
 
       {/* 2. NEWS & EVENTI */}
       <section className="space-y-6">
-        <h2 className="text-2xl font-bold text-blue-950 md:text-3xl">
+        <h2 className="text-2xl font-bold text-blue-950 md:text-3xl text-center">
           News ed Eventi
         </h2>
         {latestPosts.length > 0 ? (
@@ -96,36 +96,41 @@ export default async function HomePage() {
         )}
       </section>
 
-      {/* 3. SEZIONE PASSIONE */}
-      <section className="grid items-center gap-8 rounded-2xl bg-white p-6 shadow-sm md:grid-cols-2 md:p-10">
-        <div className="space-y-4">
-          <h2 className="text-2xl font-bold text-blue-950 md:text-3xl">
+      {/* 3. SEZIONE PASSIONE (Sfondo trasparente, senza bordo né ombra) */}
+      <section className="grid items-center gap-10 py-6 md:grid-cols-2 md:py-10">
+        <div className="space-y-5">
+          <span className="inline-block text-sm font-bold uppercase tracking-widest text-blue-800">
+            Cairo Montenotte, SV
+          </span>
+          <h2 className="text-[2rem] font-extrabold leading-tight text-[#0c101a] md:text-[2.75rem]">
             {homePage?.title || "Lo Sport la nostra Passione"}
           </h2>
           {homeHtml ? (
             <div
-              className="prose prose-slate max-w-none text-slate-700"
+              className="prose prose-lg max-w-none text-[1.125rem] leading-relaxed text-[#0c101a] prose-p:text-[1.125rem] prose-p:leading-relaxed prose-p:text-[#0c101a] prose-strong:text-[#0c101a]"
               dangerouslySetInnerHTML={{ __html: homeHtml }}
             />
           ) : (
-            <p className="leading-relaxed text-slate-700">
+            <p className="text-[1.125rem] leading-relaxed text-[#0c101a]">
               L&apos;Associazione Sportiva Dilettantistica &ldquo;Atletica
               Cairo&rdquo; nasce nel marzo 1980 per aggregazione spontanea di
               amanti dell&apos;atletica leggera.
             </p>
           )}
-          <Link
-            href="/chi-siamo"
-            className="inline-block rounded-lg bg-blue-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"
-          >
-            Scopri chi siamo
-          </Link>
+          <div className="pt-2">
+            <Link
+              href="/chi-siamo"
+              className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-800"
+            >
+              Scopri chi siamo
+            </Link>
+          </div>
         </div>
-        <div className="overflow-hidden rounded-xl bg-slate-100">
+        <div className="overflow-hidden rounded-2xl shadow-md">
           <img
             src={homePage?.coverImage || "/images/bg_group.webp"}
             alt="Gruppo Atletica Cairo"
-            className="h-full max-h-80 w-full object-cover"
+            className="h-full max-h-96 w-full object-cover"
           />
         </div>
       </section>
@@ -327,6 +332,33 @@ export default async function HomePage() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 5. SEZIONE PER TENERSI IN FORMA AD OGNI ETA' (Sfondo trasparente, senza bordo né ombra) */}
+      <section className="grid items-center gap-10 py-6 md:grid-cols-2 md:py-10">
+        <div className="space-y-5">
+          <span className="inline-block text-sm font-bold uppercase tracking-widest text-blue-800">
+            Richiedi informazioni in sede
+          </span>
+          <h2 className="text-[2rem] font-extrabold leading-tight text-[#0c101a] md:text-[2.75rem]">
+            PER TENERSI IN FORMA AD OGNI ETÀ
+          </h2>
+          <div className="pt-2">
+            <Link
+              href="/contatti"
+              className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-800"
+            >
+              CONTATTACI
+            </Link>
+          </div>
+        </div>
+        <div className="overflow-hidden rounded-2xl shadow-md">
+          <img
+            src="/images/iva3136-2-U1MD.webp"
+            alt="Per tenersi in forma"
+            className="h-full max-h-96 w-full object-cover"
+          />
         </div>
       </section>
 

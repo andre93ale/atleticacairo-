@@ -1,6 +1,14 @@
 import "../globals.css";
 import Navbar, { NavLink } from "@/components/Navbar";
 import { getMenuPages } from "@/lib/outstatic";
+import { Suspense } from "react";
+import { Poppins } from "next/font/google";
+
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-poppins",
+});
 
 export const metadata = {
   title: "A.S.D. Atletica Cairo",
@@ -36,10 +44,15 @@ export default async function SitoLayout({
   const menuLinks: NavLink[] = [{ href: "/", label: "Home" }, ...dynamicLinks];
 
   return (
-    <html lang="it">
-      <body className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
-        <Navbar links={menuLinks} />
-
+    <html lang="it" className={poppins.variable}>
+      <body className="flex min-h-screen flex-col overflow-x-hidden bg-[#f1fafa] font-sans text-[1.125rem] leading-relaxed text-[#0c101a]">
+        <Suspense
+          fallback={
+            <header className="sticky top-0 z-50 h-20 w-full bg-blue-950 shadow-lg" />
+          }
+        >
+          <Navbar links={menuLinks} />
+        </Suspense>
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
           {children}
         </main>

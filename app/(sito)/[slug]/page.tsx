@@ -36,7 +36,7 @@ async function PageContent({
 
       {contentHtml && (
         <div
-          className="prose prose-lg max-w-none rounded-2xl bg-white p-6 text-[#0c101a] shadow-sm md:p-10 prose-headings:text-blue-950 prose-p:text-[#0c101a] prose-li:text-[#0c101a] prose-strong:text-[#0c101a] prose-a:text-blue-700"
+          className="prose max-w-none text-[#0c101a]"
           dangerouslySetInnerHTML={{ __html: contentHtml }}
         />
       )}
