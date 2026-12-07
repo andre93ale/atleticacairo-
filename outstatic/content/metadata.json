@@ -1,6 +1,6 @@
 {
-  "commit": "5577012d615e8d81b3577506021f74cf63751efe",
-  "generated": "2026-12-07T16:27:13.071Z",
+  "commit": "f6c7fdee75bf2896b22f9a0d61e4cbb75728133e",
+  "generated": "2026-12-07T16:30:00.376Z",
   "metadata": [
     {
       "__outstatic": {
@@ -319,6 +319,25 @@
       "slug": "dott-roberto-rodino",
       "status": "published",
       "title": "Dott. Roberto Rodino"
+    },
+    {
+      "__outstatic": {
+        "commit": "f6c7fdee75bf2896b22f9a0d61e4cbb75728133e",
+        "hash": "1367915825",
+        "path": "outstatic/content/team/luciano-brigadoi.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "team",
+      "coverImage": "/images/brigadoi-221x300-1-Q2Nj.webp",
+      "gruppo": "allenatori",
+      "ordine": 9,
+      "publishedAt": "2026-12-07T16:28:28.740Z",
+      "slug": "luciano-brigadoi",
+      "status": "published",
+      "title": "Luciano Brigadoi"
     }
   ]
 }
