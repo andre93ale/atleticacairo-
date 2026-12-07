@@ -87,7 +87,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
             onClick={() => setIsOpen(false)}
           >
             <img
-              src="/images/Logo_45.webp"
+              src="/images/logo.webp"
               alt="Logo A.S.D. Atletica Cairo"
               className={`w-auto object-contain transition-all duration-300 ${
                 isTransparent ? "h-16 md:h-20" : "h-14"
