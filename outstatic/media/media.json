@@ -1,6 +1,6 @@
 {
-  "commit": "d8da6f65912ea61104052a389cbe8e01b527893a",
-  "generated": "2026-12-07T14:08:36.869Z",
+  "commit": "03560c2a2b88990965e99c170b3dc440088920cb",
+  "generated": "2026-12-07T14:37:35.633Z",
   "media": [
     {
       "__outstatic": {
@@ -83,6 +83,18 @@
       "alt": "",
       "filename": "logo.webp",
       "publishedAt": "2026-12-06T13:14:26.549Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "03560c2a2b88990965e99c170b3dc440088920cb",
+        "hash": "3587160022",
+        "path": "public/images/logo_cairo-MyOT.png"
+      },
+      "alt": "",
+      "filename": "logo_cairo-MyOT.png",
+      "publishedAt": "2026-12-07T14:37:35.633Z",
       "source": "images",
       "type": "image"
     },
