@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getHomeData, markdownToHtml } from "@/lib/outstatic";
+import CinquePerMilleModal from "@/components/CinquePerMilleModal";
 
 export default async function HomePage() {
   const { homePage, latestPosts } = await getHomeData();
@@ -362,14 +363,8 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="rounded-2xl bg-amber-500 px-6 py-10 text-center text-slate-950 shadow-md md:px-12">
-        <h2 className="text-2xl font-extrabold uppercase tracking-wide md:text-3xl">
-          Dona il tuo 5 x Mille all&apos;Atletica Cairo
-        </h2>
-        <div className="mt-4 inline-block rounded-lg bg-slate-950 px-6 py-3 font-mono text-xl font-bold tracking-widest text-amber-400">
-          92001060091
-        </div>
-      </section>
+      {/* 5. BANNER 5 X MILLE CON MODALE */}
+      <CinquePerMilleModal />
     </div>
   );
 }
