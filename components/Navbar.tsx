@@ -8,28 +8,27 @@ export type NavLink = {
   href: string;
   label: string;
   isExternal?: boolean;
+  children?: NavLink[];
 };
 
 export default function Navbar({ links }: { links: NavLink[] }) {
   const [isOpen, setIsOpen] = useState(false);
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
 
   const isHome = pathname === "/";
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 40);
-    };
+    const handleScroll = () => setIsScrolled(window.scrollY > 40);
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Trasparente e alta solo in cima alla Homepage; fissa con blur altrove
   const isTransparent = isHome && !isScrolled && !isOpen;
 
-  const renderLink = (link: NavLink, mobile = false) => {
+  const renderSingleLink = (link: NavLink, mobile = false) => {
     const className = mobile
       ? "block rounded-md px-3 py-2 hover:bg-blue-800/80"
       : "transition hover:text-amber-400 drop-shadow-sm";
@@ -40,7 +39,10 @@ export default function Navbar({ links }: { links: NavLink[] }) {
           href={link.href}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => setIsOpen(false)}
+          onClick={() => {
+            setIsOpen(false);
+            setOpenDropdown(null);
+          }}
           className={className}
         >
           {link.label}
@@ -51,7 +53,10 @@ export default function Navbar({ links }: { links: NavLink[] }) {
     return (
       <Link
         href={link.href}
-        onClick={() => setIsOpen(false)}
+        onClick={() => {
+          setIsOpen(false);
+          setOpenDropdown(null);
+        }}
         className={className}
       >
         {link.label}
@@ -66,7 +71,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
       } ${
         isTransparent
           ? "bg-gradient-to-b from-black/60 to-transparent py-2"
-          : "bg-blue-950/85 shadow-lg backdrop-blur-md"
+          : "bg-blue-950/90 shadow-lg backdrop-blur-md"
       }`}
     >
       <nav className="mx-auto max-w-6xl px-4">
@@ -82,7 +87,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
             onClick={() => setIsOpen(false)}
           >
             <img
-              src="/images/logo.webp"
+              src="/images/Logo_45.webp"
               alt="Logo A.S.D. Atletica Cairo"
               className={`w-auto object-contain transition-all duration-300 ${
                 isTransparent ? "h-16 md:h-20" : "h-14"
@@ -91,10 +96,48 @@ export default function Navbar({ links }: { links: NavLink[] }) {
           </Link>
 
           {/* Menu Desktop */}
-          <ul className="hidden gap-8 text-base font-semibold md:flex">
-            {links.map((link) => (
-              <li key={link.href}>{renderLink(link)}</li>
-            ))}
+          <ul className="hidden items-center gap-8 text-base font-semibold md:flex">
+            {links.map((link) =>
+              link.children ? (
+                <li key={link.label} className="group relative py-2">
+                  <button
+                    type="button"
+                    className="flex cursor-pointer items-center gap-1.5 transition hover:text-amber-400 drop-shadow-sm"
+                  >
+                    <span>{link.label}</span>
+                    <svg
+                      className="h-4 w-4 transition-transform group-hover:rotate-180"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M19 9l-7 7-7-7"
+                      />
+                    </svg>
+                  </button>
+
+                  {/* Tendina Desktop */}
+                  <ul className="invisible absolute top-full left-0 w-56 rounded-xl border border-white/10 bg-blue-950/95 p-2 opacity-0 shadow-xl backdrop-blur-md transition-all duration-200 group-hover:visible group-hover:opacity-100">
+                    {link.children.map((child) => (
+                      <li key={child.href}>
+                        <Link
+                          href={child.href}
+                          className="block rounded-lg px-4 py-2.5 text-sm font-medium text-white transition hover:bg-blue-900 hover:text-amber-400"
+                        >
+                          {child.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ) : (
+                <li key={link.href}>{renderSingleLink(link)}</li>
+              ),
+            )}
           </ul>
 
           {/* Bottone Hamburger Mobile */}
@@ -140,10 +183,59 @@ export default function Navbar({ links }: { links: NavLink[] }) {
         {/* Menu Mobile */}
         {isOpen && (
           <div className="border-t border-white/15 pb-4 pt-2 md:hidden">
-            <ul className="flex flex-col space-y-2 text-lg font-medium">
-              {links.map((link) => (
-                <li key={link.href}>{renderLink(link, true)}</li>
-              ))}
+            <ul className="flex flex-col space-y-1 text-lg font-medium">
+              {links.map((link) =>
+                link.children ? (
+                  <li key={link.label}>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setOpenDropdown(
+                          openDropdown === link.label ? null : link.label,
+                        )
+                      }
+                      className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left hover:bg-blue-800/80"
+                    >
+                      <span>{link.label}</span>
+                      <svg
+                        className={`h-5 w-5 transition-transform ${
+                          openDropdown === link.label ? "rotate-180" : ""
+                        }`}
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M19 9l-7 7-7-7"
+                        />
+                      </svg>
+                    </button>
+                    {openDropdown === link.label && (
+                      <ul className="mt-1 space-y-1 border-l-2 border-amber-400 pl-6">
+                        {link.children.map((child) => (
+                          <li key={child.href}>
+                            <Link
+                              href={child.href}
+                              onClick={() => {
+                                setIsOpen(false);
+                                setOpenDropdown(null);
+                              }}
+                              className="block rounded-md px-3 py-1.5 text-base text-blue-100 hover:bg-blue-800/80 hover:text-white"
+                            >
+                              {child.label}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                ) : (
+                  <li key={link.href}>{renderSingleLink(link, true)}</li>
+                ),
+              )}
             </ul>
           </div>
         )}

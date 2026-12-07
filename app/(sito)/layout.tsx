@@ -41,7 +41,18 @@ export default async function SitoLayout({
           { href: "/contatti", label: "Contatti" },
         ];
 
-  const menuLinks: NavLink[] = [{ href: "/", label: "Home" }, ...dynamicLinks];
+  const menuLinks: NavLink[] = [
+    { href: "/", label: "Home" },
+    {
+      href: "#",
+      label: "Le Nostre Origini",
+      children: [
+        { href: "/chi-siamo", label: "Chi siamo" },
+        { href: "/dirigenza-e-allenatori", label: "Dirigenza e Allenatori" },
+      ],
+    },
+    ...dynamicLinks,
+  ];
 
   return (
     <html lang="it" className={poppins.variable} overflow-x-hidden="true">

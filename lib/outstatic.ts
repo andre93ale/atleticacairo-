@@ -98,3 +98,29 @@ export async function getPostBySlug(slug: string) {
 
   return post;
 }
+
+export type TeamMember = OstDocument & {
+  gruppo?: string;
+  ruolo?: string;
+  ordine?: number | string;
+};
+
+export async function getTeamMembers(): Promise<TeamMember[]> {
+  "use cache";
+  const db = await load();
+
+  const members = (await db
+    .find({ collection: "team", status: "published" }, [
+      "title",
+      "slug",
+      "coverImage",
+      "gruppo",
+      "ruolo",
+      "ordine",
+    ])
+    .toArray()) as TeamMember[];
+
+  return members.sort(
+    (a, b) => (Number(a.ordine) || 99) - (Number(b.ordine) || 99),
+  );
+}
