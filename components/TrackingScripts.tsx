@@ -7,38 +7,40 @@ export default function TrackingScripts() {
     // 1. Evita duplicati se il componente si rimonta
     if (document.getElementById("iubenda-cs-script")) return;
 
-    // 2. Configurazione globale Iubenda
-    const w = window as unknown as { _iub: unknown[] };
-    w._iub = w._iub || [];
-    w._iub.push({
-      csConfiguration: {
-        askConsentAtCookiePolicyUpdate: true,
-        enableFadp: true,
-        enableLgpd: true,
-        enableUspr: true,
-        fadpApplies: true,
-        floatingPreferencesButtonDisplay: "bottom-left",
-        perPurposeConsent: true,
-        siteId: 3351496,
-        usprApplies: true,
-        whitelabel: false,
-        cookiePolicyId: 78735775,
-        lang: "it",
-        cookiePolicyUrl: `${window.location.origin}/privacy-e-cookies`,
-        privacyPolicyUrl: `${window.location.origin}/termini-e-condizioni`,
-        privacyPolicyNoticeAtCollectionUrl: `${window.location.origin}/termini-e-condizioni`,
-        banner: {
-          acceptButtonDisplay: true,
-          closeButtonDisplay: false,
-          customizeButtonDisplay: true,
-          explicitWithdrawal: true,
-          listPurposes: true,
-          position: "float-top-center",
-          rejectButtonDisplay: true,
-          showPurposesToggles: true,
-        },
+    // 2. Configurazione globale Iubenda (assegnazione diretta a csConfiguration)
+    const w = window as unknown as {
+      _iub: {
+        csConfiguration?: Record<string, unknown>;
+      };
+    };
+    w._iub = w._iub || {};
+    w._iub.csConfiguration = {
+      askConsentAtCookiePolicyUpdate: true,
+      enableFadp: true,
+      enableLgpd: true,
+      enableUspr: true,
+      fadpApplies: true,
+      floatingPreferencesButtonDisplay: "bottom-left",
+      perPurposeConsent: true,
+      siteId: 3351496,
+      usprApplies: true,
+      whitelabel: false,
+      cookiePolicyId: 78735775,
+      lang: "it",
+      cookiePolicyUrl: `${window.location.origin}/privacy-e-cookies`,
+      privacyPolicyUrl: `${window.location.origin}/termini-e-condizioni`,
+      privacyPolicyNoticeAtCollectionUrl: `${window.location.origin}/termini-e-condizioni`,
+      banner: {
+        acceptButtonDisplay: true,
+        closeButtonDisplay: false,
+        customizeButtonDisplay: true,
+        explicitWithdrawal: true,
+        listPurposes: true,
+        position: "float-top-center",
+        rejectButtonDisplay: true,
+        showPurposesToggles: true,
       },
-    });
+    };
 
     // 3. Carica GPP Stub di Iubenda
     const stubScript = document.createElement("script");
