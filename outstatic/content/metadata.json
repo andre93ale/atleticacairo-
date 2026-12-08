@@ -1,6 +1,6 @@
 {
-  "commit": "bd613caa211db559d83f37524332453c3a849f10",
-  "generated": "2026-12-08T08:48:23.048Z",
+  "commit": "aa8561e0bdda68c84697409cac544e2408af4ccc",
+  "generated": "2026-12-08T08:50:58.736Z",
   "metadata": [
     {
       "__outstatic": {
@@ -540,8 +540,8 @@
     },
     {
       "__outstatic": {
-        "commit": "bd613caa211db559d83f37524332453c3a849f10",
-        "hash": "3139295163",
+        "commit": "aa8561e0bdda68c84697409cac544e2408af4ccc",
+        "hash": "1973520044",
         "path": "outstatic/content/pagine/privacy-policy.md"
       },
       "author": {
