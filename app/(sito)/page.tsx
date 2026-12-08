@@ -65,6 +65,8 @@ export default async function HomePage() {
           <img
             src={homePage.coverImage}
             alt="Atletica Cairo"
+            fetchPriority="high"
+            decoding="sync"
             className="absolute inset-0 h-full w-full object-cover opacity-55"
           />
         )}
