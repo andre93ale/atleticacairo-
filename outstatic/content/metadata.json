@@ -1,6 +1,6 @@
 {
-  "commit": "aa8561e0bdda68c84697409cac544e2408af4ccc",
-  "generated": "2026-12-08T08:50:58.736Z",
+  "commit": "e07fb4dc64f5977f75a681b76688bc55f22d89b4",
+  "generated": "2026-12-08T09:16:04.542Z",
   "metadata": [
     {
       "__outstatic": {
@@ -540,9 +540,9 @@
     },
     {
       "__outstatic": {
-        "commit": "aa8561e0bdda68c84697409cac544e2408af4ccc",
-        "hash": "1973520044",
-        "path": "outstatic/content/pagine/privacy-policy.md"
+        "commit": "e07fb4dc64f5977f75a681b76688bc55f22d89b4",
+        "hash": "315715800",
+        "path": "outstatic/content/pagine/termini-e-condizioni.md"
       },
       "author": {
         "name": "",
@@ -550,9 +550,9 @@
       },
       "collection": "pagine",
       "publishedAt": "2026-12-08T08:47:49.486Z",
-      "slug": "privacy-policy",
-      "status": "draft",
-      "title": "Privacy Policy"
+      "slug": "termini-e-condizioni",
+      "status": "published",
+      "title": "Termini e Condizioni"
     }
   ]
 }

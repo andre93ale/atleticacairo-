@@ -1,11 +1,11 @@
 ---
-title: Privacy Policy
+title: Termini e Condizioni
 publishedAt: 2026-12-08T08:47:49.486Z
-status: draft
+status: published
 author:
   name: ""
   picture: https://avatars.githubusercontent.com/u/9781904?v=4
-slug: privacy-policy
+slug: termini-e-condizioni
 ---
 
 ### Chi siamo
@@ -52,6 +52,6 @@ Per gli utenti che si registrano sul nostro sito web (se presenti), memorizziamo
 
 Se hai un account su questo sito, o hai lasciato commenti, puoi richiedere di ricevere un file esportato dal sito con i dati personali che abbiamo su di te, compresi i dati che ci hai fornito. Puoi anche richiedere che cancelliamo tutti i dati personali che ti riguardano. Questo non include i dati che siamo obbligati a conservare per scopi amministrativi, legali o di sicurezza.
 
-### Dove i tuoi dati sono inviati 
+### Dove i tuoi dati sono inviati
 
 I commenti dei visitatori possono essere controllati attraverso un servizio di rilevamento automatico dello spam.
