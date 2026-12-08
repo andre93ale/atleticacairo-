@@ -18,9 +18,9 @@ export const metadata = {
   description:
     "Associazione Sportiva Dilettantistica Atletica Cairo - Cairo Montenotte (SV)",
   icons: {
-    icon: "/images/Logo_45.webp",
-    shortcut: "/images/Logo_45.webp",
-    apple: "/images/Logo_45.webp",
+    icon: "/images/logo_cairo-MyOT.png",
+    shortcut: "/images/logo_cairo-MyOT.png",
+    apple: "/images/logo_cairo-MyOT.png",
   },
 };
 
