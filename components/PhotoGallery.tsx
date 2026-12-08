@@ -64,6 +64,7 @@ export default function PhotoGallery({
               key={src}
               type="button"
               onClick={() => setSelectedIndex(index)}
+              aria-label={`Apri foto ${index + 1} di ${images.length} a schermo intero`}
               className="group relative h-64 w-80 shrink-0 snap-center overflow-hidden rounded-xl bg-slate-200 shadow-sm focus:outline-none sm:w-96"
             >
               <img
@@ -96,11 +97,15 @@ export default function PhotoGallery({
       {selectedIndex !== null && (
         <div
           onClick={() => setSelectedIndex(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Anteprima foto ${selectedIndex + 1} di ${images.length}`}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4"
         >
           <button
             type="button"
             onClick={() => setSelectedIndex(null)}
+            aria-label="Chiudi anteprima foto"
             className="absolute top-4 right-4 rounded-full bg-white/10 px-4 py-2 text-xl font-bold text-white hover:bg-white/25"
           >
             ×
@@ -114,6 +119,7 @@ export default function PhotoGallery({
                 (selectedIndex - 1 + images.length) % images.length,
               );
             }}
+            aria-label="Foto precedente"
             className="absolute left-4 rounded-full bg-white/10 px-4 py-2 text-2xl text-white hover:bg-white/25"
           >
             ‹
@@ -121,7 +127,7 @@ export default function PhotoGallery({
 
           <img
             src={images[selectedIndex]}
-            alt="Ingrandimento foto"
+            alt={`${title} - Foto ${selectedIndex + 1}`}
             onClick={(e) => e.stopPropagation()}
             className="max-h-[85vh] max-w-[90vw] rounded-lg object-contain shadow-2xl"
           />
@@ -132,6 +138,7 @@ export default function PhotoGallery({
               e.stopPropagation();
               setSelectedIndex((selectedIndex + 1) % images.length);
             }}
+            aria-label="Foto successiva"
             className="absolute right-4 rounded-full bg-white/10 px-4 py-2 text-2xl text-white hover:bg-white/25"
           >
             ›

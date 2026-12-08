@@ -31,27 +31,26 @@ export default function CinquePerMilleModal() {
   return (
     <>
       {/* Banner cliccabile in Homepage */}
-      <section
+      <button
+        type="button"
         onClick={() => setIsOpen(true)}
-        role="button"
-        tabIndex={0}
-        onKeyDown={(e) => e.key === "Enter" && setIsOpen(true)}
-        className="group cursor-pointer rounded-2xl bg-amber-500 px-6 py-10 text-center text-slate-950 shadow-md transition hover:bg-amber-400 hover:shadow-xl md:px-12"
+        aria-label="Apri istruzioni per donare il 5 per mille all'Atletica Cairo"
+        className="group block w-full cursor-pointer rounded-2xl bg-amber-500 px-6 py-10 text-center text-slate-950 shadow-md transition hover:bg-amber-400 hover:shadow-xl md:px-12"
       >
-        <h2 className="text-2xl font-extrabold uppercase tracking-wide md:text-3xl">
+        <span className="block text-2xl font-extrabold uppercase tracking-wide md:text-3xl">
           Dona il tuo 5 x Mille all&apos;Atletica Cairo
-        </h2>
-        <p className="mt-2 text-sm font-medium text-slate-900">
+        </span>
+        <span className="mt-2 block text-sm font-medium text-slate-900">
           Clicca qui per scoprire come sostenerci nella dichiarazione dei
           redditi
-        </p>
-        <div className="mt-4 inline-flex items-center gap-3 rounded-lg bg-slate-950 px-6 py-3 font-mono text-xl font-bold tracking-widest text-amber-400 transition group-hover:scale-105">
+        </span>
+        <span className="mt-4 inline-flex items-center gap-3 rounded-lg bg-slate-950 px-6 py-3 font-mono text-xl font-bold tracking-widest text-amber-400 transition group-hover:scale-105">
           <span>92001060091</span>
           <span className="rounded bg-amber-500/20 px-2 py-0.5 font-sans text-xs font-semibold uppercase tracking-normal text-amber-300">
             Info ↗
           </span>
-        </div>
-      </section>
+        </span>
+      </button>
 
       {/* Finestra Modale (Popup) */}
       {isOpen && (

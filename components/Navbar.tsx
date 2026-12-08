@@ -126,6 +126,13 @@ export default function Navbar({ links }: { links: NavLink[] }) {
                   <li key={link.label} className="group relative py-2">
                     <button
                       type="button"
+                      onClick={() =>
+                        setOpenDropdown(
+                          openDropdown === link.label ? null : link.label,
+                        )
+                      }
+                      aria-expanded={openDropdown === link.label}
+                      aria-haspopup="true"
                       className="flex cursor-pointer items-center gap-1.5 transition hover:text-amber-400 drop-shadow-sm"
                     >
                       <span>{link.label}</span>
@@ -145,7 +152,13 @@ export default function Navbar({ links }: { links: NavLink[] }) {
                     </button>
 
                     {/* Tendina Desktop */}
-                    <ul className="invisible absolute top-full left-0 w-56 rounded-xl border border-white/10 bg-blue-950/95 p-2 opacity-0 shadow-xl backdrop-blur-md transition-all duration-200 group-hover:visible group-hover:opacity-100">
+                    <ul
+                      className={`absolute top-full left-0 w-56 rounded-xl border border-white/10 bg-blue-950/95 p-2 shadow-xl backdrop-blur-md transition-all duration-200 ${
+                        openDropdown === link.label
+                          ? "visible opacity-100"
+                          : "invisible opacity-0 group-hover:visible group-hover:opacity-100"
+                      }`}
+                    >
                       {link.children.map((child) => (
                         <li key={child.href}>
                           <Link
