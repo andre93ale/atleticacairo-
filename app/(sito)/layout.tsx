@@ -1,8 +1,11 @@
+import { Suspense } from "react";
+import { Poppins } from "next/font/google";
+import Script from "next/script";
+import Link from "next/link";
 import "../globals.css";
 import Navbar, { NavLink } from "@/components/Navbar";
 import { getMenuPages } from "@/lib/outstatic";
-import { Suspense } from "react";
-import { Poppins } from "next/font/google";
+import TrackingScripts from "@/components/TrackingScripts";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -57,8 +60,14 @@ export default async function SitoLayout({
   ];
 
   return (
-    <html lang="it" className={poppins.variable} overflow-x-hidden="true">
+    <html
+      lang="it"
+      className={`${poppins.variable} overflow-x-hidden`}
+      suppressHydrationWarning
+    >
       <body className="flex min-h-screen flex-col overflow-x-hidden bg-[#f1fafa] font-sans text-[1.125rem] leading-relaxed text-[#0c101a]">
+        {/* 1. Configurazione e script Iubenda */}
+        <TrackingScripts />
         <Suspense
           fallback={
             <header className="sticky top-0 z-50 h-20 w-full bg-blue-950 shadow-lg" />
@@ -66,6 +75,7 @@ export default async function SitoLayout({
         >
           <Navbar links={menuLinks} />
         </Suspense>
+
         <main className="w-full flex-1">{children}</main>
 
         <footer className="bg-slate-950 text-slate-300">
@@ -166,8 +176,23 @@ export default async function SitoLayout({
             </div>
           </div>
 
-          <div className="border-t border-slate-800 py-4 text-center text-xs text-slate-500">
-            © 2026 A.S.D. Atletica Cairo — Tutti i diritti riservati
+          {/* Barra inferiore con link alle pagine legali create su Outstatic */}
+          <div className="border-t border-slate-800 py-5 text-center text-xs text-slate-400">
+            <div className="mb-2 flex justify-center gap-6">
+              <Link
+                href="/termini-e-condizioni"
+                className="hover:text-amber-400 hover:underline"
+              >
+                Termini e Condizioni
+              </Link>
+              <Link
+                href="/privacy-e-cookies"
+                className="hover:text-amber-400 hover:underline"
+              >
+                Privacy e Cookies
+              </Link>
+            </div>
+            <p>© 2026 A.S.D. Atletica Cairo — Tutti i diritti riservati</p>
           </div>
         </footer>
       </body>

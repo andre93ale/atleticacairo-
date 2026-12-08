@@ -150,14 +150,15 @@ async function PageContent({
   const contentHtml = page.content ? await markdownToHtml(page.content) : "";
 
   let galleryImages: string[] = [];
-  if (slug === "speciale-45") {
-    const galleryDir = path.join(process.cwd(), "public", "images", "cena2025");
+  if (slug === "speciale-45" || slug === "chi-siamo") {
+    const folderName = slug === "speciale-45" ? "cena2025" : "origini";
+    const galleryDir = path.join(process.cwd(), "public", "images", folderName);
     if (fs.existsSync(galleryDir)) {
       galleryImages = fs
         .readdirSync(galleryDir)
         .filter((file) => /\.(webp|jpe?g|png)$/i.test(file))
         .sort()
-        .map((file) => `/images/cena2025/${file}`);
+        .map((file) => `/images/${folderName}/${file}`);
     }
   }
 
@@ -199,6 +200,16 @@ async function PageContent({
       )}
 
       {slug === "speciale-45" && <PhotoGallery images={galleryImages} />}
+
+      {slug === "chi-siamo" && (
+        <PhotoGallery
+          images={galleryImages}
+          subtitle="Un po’ della nostra storia.."
+          title="Le Nostre Origini"
+          description="Qualche foto ricordo delle nostre origini.."
+          showCredit={false}
+        />
+      )}
 
       {/* Blocco automatico Dirigenza e Allenatori */}
       {slug === "dirigenza-e-allenatori" && <TeamSection />}

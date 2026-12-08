@@ -2,7 +2,19 @@
 
 import { useRef, useState } from "react";
 
-export default function PhotoGallery({ images }: { images: string[] }) {
+export default function PhotoGallery({
+  images,
+  subtitle = "Galleria Fotografica",
+  title = "Cena Sociale Atletica Cairo 2025",
+  description,
+  showCredit = true,
+}: {
+  images: string[];
+  subtitle?: string;
+  title?: string;
+  description?: string;
+  showCredit?: boolean;
+}) {
   const sliderRef = useRef<HTMLDivElement>(null);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
 
@@ -21,13 +33,14 @@ export default function PhotoGallery({ images }: { images: string[] }) {
     <section className="space-y-6 border-t border-slate-200 pt-10">
       <div className="text-center">
         <span className="text-sm font-bold uppercase tracking-widest text-blue-800">
-          Galleria Fotografica
+          {subtitle}
         </span>
         <h2 className="mt-1 text-2xl font-extrabold uppercase text-blue-950 md:text-3xl">
-          Cena Sociale Atletica Cairo 2025
+          {title}
         </h2>
-        <p className="mt-2 text-sm text-slate-500">
-          Scorri le foto ({images.length} scatti) o clicca per ingrandire
+        <p className="mt-2 text-base text-slate-600">
+          {description ||
+            `Scorri le foto (${images.length} scatti) o clicca per ingrandire`}
         </p>
       </div>
 
@@ -73,9 +86,11 @@ export default function PhotoGallery({ images }: { images: string[] }) {
         </button>
       </div>
 
-      <p className="text-center text-sm italic text-slate-600">
-        Si ringrazia il Sig. Silvano Baccino per il servizio fotografico.
-      </p>
+      {showCredit && (
+        <p className="text-center text-sm italic text-slate-600">
+          Si ringrazia il Sig. Silvano Baccino per il servizio fotografico.
+        </p>
+      )}
 
       {/* Lightbox ingrandimento foto */}
       {selectedIndex !== null && (
