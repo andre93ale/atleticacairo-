@@ -113,6 +113,8 @@ export default function Navbar({ links }: { links: NavLink[] }) {
               <img
                 src="/images/logo.webp"
                 alt="Logo A.S.D. Atletica Cairo"
+                width={180}
+                height={80}
                 className={`w-auto object-contain transition-all duration-300 ${
                   isTransparent ? "h-16 md:h-20" : "h-14"
                 }`}

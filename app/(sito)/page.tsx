@@ -117,6 +117,8 @@ export default async function HomePage() {
                     src={post.coverImage}
                     alt={post.title}
                     className="h-48 w-full object-cover"
+                    loading="lazy"
+                    decoding="async"
                   />
                 ) : (
                   <div className="flex h-48 w-full items-center justify-center bg-blue-100 text-sm font-medium text-blue-800">
@@ -395,6 +397,8 @@ export default async function HomePage() {
             src="/images/iva3136-2-U1MD.webp"
             alt="Per tenersi in forma ad ogni età"
             className="h-full max-h-96 w-full object-cover"
+            loading="lazy"
+            decoding="async"
           />
         </div>
 
