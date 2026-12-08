@@ -1,6 +1,6 @@
 {
-  "commit": "1908a736cec413b4165f4d7162cf7106cd9c8ac4",
-  "generated": "2026-12-07T19:31:44.383Z",
+  "commit": "145076e5d82c7af63f56977eaa67dd66f364a8fb",
+  "generated": "2026-12-08T08:42:51.961Z",
   "metadata": [
     {
       "__outstatic": {
@@ -521,6 +521,22 @@
       "slug": "contatti",
       "status": "published",
       "title": "Contatti"
+    },
+    {
+      "__outstatic": {
+        "commit": "145076e5d82c7af63f56977eaa67dd66f364a8fb",
+        "hash": "1529115157",
+        "path": "outstatic/content/pagine/privacy-e-cookies.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-08T08:42:12.122Z",
+      "slug": "privacy-e-cookies",
+      "status": "published",
+      "title": "Privacy e Cookies"
     }
   ]
 }
