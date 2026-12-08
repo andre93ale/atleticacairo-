@@ -7,9 +7,58 @@ export default async function HomePage() {
   const homeHtml = homePage?.content
     ? await markdownToHtml(homePage.content)
     : "";
-
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SportsOrganization",
+    name: "A.S.D. Atletica Cairo",
+    alternateName: "Atletica Cairo",
+    url: "https://atleticacairo.it",
+    logo: "https://atleticacairo.it",
+    image: "https://atleticacairo.it",
+    description:
+      "Associazione Sportiva Dilettantistica Atletica Cairo fondata nel 1980. Corsi di atletica leggera, corsa, pista e preparazione atletica allo Stadio Comunale Cesare Brin di Cairo Montenotte (SV).",
+    foundingDate: "1980-03",
+    sport: "Atletica Leggera",
+    memberOf: {
+      "@type": "SportsOrganization",
+      name: "F.I.D.A.L. - Federazione Italiana Atletica Leggera",
+    },
+    telephone: "+39-019-502205",
+    email: "cairoatletica@gmail.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Località Vesima - Stadio Comunale Cesare Brin",
+      addressLocality: "Cairo Montenotte",
+      addressRegion: "SV",
+      postalCode: "17014",
+      addressCountry: "IT",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 44.403985,
+      longitude: 8.282911,
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: "Monday",
+        opens: "17:00",
+        closes: "18:30",
+      },
+    ],
+    sameAs: [
+      "https://www.facebook.com/AtleticaCairo",
+      "https://www.instagram.com/atleticacairo/",
+      "https://www.fidal.it/societa/Atletica-Cairo/SV021",
+    ],
+  };
   return (
     <div className="space-y-16">
+      {/* Dati strutturati SEO Locale per Google */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       {/* 1. HERO BANNER (Larghezza piena edge-to-edge sotto l'header trasparente) */}
       <section className="relative w-full overflow-hidden bg-blue-950 pt-36 pb-20 text-white shadow-xl md:pt-44 md:pb-28">
         {homePage?.coverImage && (

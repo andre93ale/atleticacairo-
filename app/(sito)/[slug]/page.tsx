@@ -304,3 +304,50 @@ export default function DynamicPage({
 export async function generateStaticParams() {
   return await getAllPagesSlugs();
 }
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const page = await getPageBySlug(slug);
+
+  if (!page) return {};
+
+  const description =
+    page.description ||
+    (page.content
+      ? page.content
+          .replace(/[#*`>\[\]]/g, "")
+          .slice(0, 155)
+          .trim() + "..."
+      : `${page.title} - A.S.D. Atletica Cairo (Cairo Montenotte, SV)`);
+
+  const imageUrl = page.coverImage || "/images/logo.webp";
+
+  return {
+    title: `${page.title} | A.S.D. Atletica Cairo`,
+    description,
+    openGraph: {
+      title: `${page.title} | A.S.D. Atletica Cairo`,
+      description,
+      url: `https://www.atleticacairo.it/${slug}`,
+      siteName: "A.S.D. Atletica Cairo",
+      locale: "it_IT",
+      type: "website",
+      images: [
+        {
+          url: imageUrl,
+          alt: page.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${page.title} | A.S.D. Atletica Cairo`,
+      description,
+      images: [imageUrl],
+    },
+  };
+}

@@ -93,15 +93,40 @@ export async function generateMetadata({
 
   if (!post) return {};
 
+  const description =
+    post.description ||
+    (post.content
+      ? post.content
+          .replace(/[#*`>\[\]]/g, "")
+          .slice(0, 155)
+          .trim() + "..."
+      : `Leggi l'articolo ${post.title} sul sito ufficiale dell'A.S.D. Atletica Cairo.`);
+
+  const imageUrl = post.coverImage || "/images/logo.webp";
+
   return {
     title: `${post.title} | A.S.D. Atletica Cairo`,
-    description:
-      post.description ||
-      `Leggi l'articolo ${post.title} sul sito ufficiale dell'A.S.D. Atletica Cairo.`,
+    description,
     openGraph: {
       title: post.title,
-      description: post.description || "",
-      images: post.coverImage ? [post.coverImage] : ["/images/logo.webp"],
+      description,
+      url: `https://www.atleticacairo.it/news/${slug}`,
+      siteName: "A.S.D. Atletica Cairo",
+      locale: "it_IT",
+      type: "article",
+      publishedTime: post.publishedAt,
+      images: [
+        {
+          url: imageUrl,
+          alt: post.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description,
+      images: [imageUrl],
     },
   };
 }

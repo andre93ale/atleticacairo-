@@ -14,6 +14,7 @@ const poppins = Poppins({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://www.atleticacairo.it"),
   title: "A.S.D. Atletica Cairo",
   description:
     "Associazione Sportiva Dilettantistica Atletica Cairo - Cairo Montenotte (SV)",
