@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -11,6 +10,18 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  outputFileTracingIncludes: {
+    "/**": ["./outstatic/content/**/*"],
+  },
+  async redirects() {
+    return [
+      {
+        source: "/chi-siamo/dirigenza-e-allenatori",
+        destination: "/dirigenza-e-allenatori",
+        permanent: true,
+      },
+    ];
   },
 };
 

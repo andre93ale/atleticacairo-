@@ -81,3 +81,27 @@ export default function NewsDetailPage({
 export async function generateStaticParams() {
   return await getAllPostsSlugs();
 }
+
+// Esempio da aggiungere in app/(sito)/news/[slug]/page.tsx
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const post = await getPostBySlug(slug);
+
+  if (!post) return {};
+
+  return {
+    title: `${post.title} | A.S.D. Atletica Cairo`,
+    description:
+      post.description ||
+      `Leggi l'articolo ${post.title} sul sito ufficiale dell'A.S.D. Atletica Cairo.`,
+    openGraph: {
+      title: post.title,
+      description: post.description || "",
+      images: post.coverImage ? [post.coverImage] : ["/images/logo.webp"],
+    },
+  };
+}
