@@ -1,6 +1,6 @@
 {
-  "commit": "e07fb4dc64f5977f75a681b76688bc55f22d89b4",
-  "generated": "2026-12-08T09:16:04.542Z",
+  "commit": "b4d94dc8df86e996f20d0f35eab6ef4ba3938178",
+  "generated": "2026-12-08T10:47:01.269Z",
   "metadata": [
     {
       "__outstatic": {
@@ -506,24 +506,6 @@
     },
     {
       "__outstatic": {
-        "commit": "1908a736cec413b4165f4d7162cf7106cd9c8ac4",
-        "hash": "2709437989",
-        "path": "outstatic/content/pagine/contatti.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "pagine",
-      "mostraInMenu": "si",
-      "ordine": 5,
-      "publishedAt": "2026-12-06T17:45:37.766Z",
-      "slug": "contatti",
-      "status": "published",
-      "title": "Contatti"
-    },
-    {
-      "__outstatic": {
         "commit": "145076e5d82c7af63f56977eaa67dd66f364a8fb",
         "hash": "1529115157",
         "path": "outstatic/content/pagine/privacy-e-cookies.md"
@@ -553,6 +535,24 @@
       "slug": "termini-e-condizioni",
       "status": "published",
       "title": "Termini e Condizioni"
+    },
+    {
+      "__outstatic": {
+        "commit": "b4d94dc8df86e996f20d0f35eab6ef4ba3938178",
+        "hash": "3758523596",
+        "path": "outstatic/content/pagine/contatti.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "mostraInMenu": "si",
+      "ordine": 5,
+      "publishedAt": "2026-12-06T17:45:37.766Z",
+      "slug": "contatti",
+      "status": "published",
+      "title": "Contatti"
     }
   ]
 }
