@@ -5,6 +5,7 @@ import fs from "fs";
 import path from "path";
 import PhotoGallery from "@/components/PhotoGallery";
 import CalcoliPercorsi from "@/components/CalcoliPercorsi";
+import { getAllPagesSlugs } from "@/lib/outstatic";
 
 async function TeamSection() {
   const members = await getTeamMembers();
@@ -299,4 +300,7 @@ export default function DynamicPage({
       <PageContent paramsPromise={params} />
     </Suspense>
   );
+}
+export async function generateStaticParams() {
+  return await getAllPagesSlugs();
 }

@@ -124,3 +124,21 @@ export async function getTeamMembers(): Promise<TeamMember[]> {
     (a, b) => (Number(a.ordine) || 99) - (Number(b.ordine) || 99),
   );
 }
+
+export async function getAllPagesSlugs() {
+  "use cache";
+  const db = await load();
+  const pages = await db
+    .find({ collection: "pagine", status: "published" }, ["slug"])
+    .toArray();
+  return pages.map((p) => ({ slug: p.slug }));
+}
+
+export async function getAllPostsSlugs() {
+  "use cache";
+  const db = await load();
+  const posts = await db
+    .find({ collection: "posts", status: "published" }, ["slug"])
+    .toArray();
+  return posts.map((p) => ({ slug: p.slug }));
+}

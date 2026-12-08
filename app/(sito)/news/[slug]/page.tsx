@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, markdownToHtml } from "@/lib/outstatic";
+import { getAllPostsSlugs } from "@/lib/outstatic";
 
 async function NewsContent({
   paramsPromise,
@@ -75,4 +76,8 @@ export default function NewsDetailPage({
       <NewsContent paramsPromise={params} />
     </Suspense>
   );
+}
+
+export async function generateStaticParams() {
+  return await getAllPostsSlugs();
 }
