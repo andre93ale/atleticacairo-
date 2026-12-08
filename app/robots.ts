@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/outstatic", "/api/"],
     },
-    sitemap: "https://atleticacairo.it",
+    sitemap: "https://www.atleticacairo.it/sitemap.xml",
   };
 }
