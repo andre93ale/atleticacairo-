@@ -1,6 +1,6 @@
 {
-  "commit": "145076e5d82c7af63f56977eaa67dd66f364a8fb",
-  "generated": "2026-12-08T08:42:51.961Z",
+  "commit": "bd613caa211db559d83f37524332453c3a849f10",
+  "generated": "2026-12-08T08:48:23.048Z",
   "metadata": [
     {
       "__outstatic": {
@@ -537,6 +537,22 @@
       "slug": "privacy-e-cookies",
       "status": "published",
       "title": "Privacy e Cookies"
+    },
+    {
+      "__outstatic": {
+        "commit": "bd613caa211db559d83f37524332453c3a849f10",
+        "hash": "3139295163",
+        "path": "outstatic/content/pagine/privacy-policy.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-08T08:47:49.486Z",
+      "slug": "privacy-policy",
+      "status": "draft",
+      "title": "Privacy Policy"
     }
   ]
 }
