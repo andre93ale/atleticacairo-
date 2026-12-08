@@ -6,6 +6,7 @@ import path from "path";
 import PhotoGallery from "@/components/PhotoGallery";
 import CalcoliPercorsi from "@/components/CalcoliPercorsi";
 import { getAllPagesSlugs } from "@/lib/outstatic";
+import Link from "next/link";
 
 async function TeamSection() {
   const members = await getTeamMembers();
@@ -163,8 +164,84 @@ async function PageContent({
     }
   }
 
+  const originiSlugs = [
+    "chi-siamo",
+    "statuto",
+    "dirigenza-e-allenatori",
+    "speciale-45",
+  ];
+  const isInOrigini = originiSlugs.includes(slug);
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://atleticacairo.it",
+      },
+      ...(isInOrigini
+        ? [
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Le Nostre Origini",
+            },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: page.title,
+              item: `https://atleticacairo.it{slug}`,
+            },
+          ]
+        : [
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: page.title,
+              item: `https://atleticacairo.it{slug}`,
+            },
+          ]),
+    ],
+  };
+
   return (
     <article className="mx-auto max-w-5xl space-y-8 px-4 py-8">
+      {/* Dati strutturati Breadcrumb per Google e Agenti AI */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
+      {/* Barra Breadcrumb visiva */}
+      <nav
+        aria-label="Percorso di navigazione"
+        className="text-sm text-slate-500"
+      >
+        <ol className="flex flex-wrap items-center gap-2">
+          <li>
+            <Link
+              href="/"
+              className="font-medium text-blue-800 hover:underline"
+            >
+              Home
+            </Link>
+          </li>
+          {isInOrigini && (
+            <>
+              <li aria-hidden="true">/</li>
+              <li className="font-medium text-slate-600">Le Nostre Origini</li>
+            </>
+          )}
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" className="font-semibold text-[#0c101a]">
+            {page.title}
+          </li>
+        </ol>
+      </nav>
+
       <header
         className={`space-y-4 border-b border-slate-200 pb-6 ${
           slug === "safeguarding" ||
