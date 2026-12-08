@@ -45,20 +45,21 @@ export default function TrackingScripts() {
 
       // 3. Carica GPP Stub di Iubenda
       const stubScript = document.createElement("script");
-      stubScript.src = "https://iubenda.com";
+      stubScript.src = "https://cdn.iubenda.com/cs/gpp/stub.js";
       document.head.appendChild(stubScript);
 
       // 4. Carica Cookie Solution principale di Iubenda
       const csScript = document.createElement("script");
       csScript.id = "iubenda-cs-script";
-      csScript.src = "https://iubenda.com";
+      csScript.src = "https://cdn.iubenda.com/cs/iubenda_cs.js";
       csScript.charset = "UTF-8";
       csScript.async = true;
       document.head.appendChild(csScript);
 
       // 5. Carica Google Analytics (GA4)
       const gaScript = document.createElement("script");
-      gaScript.src = "https://googletagmanager.com";
+      gaScript.src =
+        "https://www.googletagmanager.com/gtag/js?id=UA-78457588-1";
       gaScript.async = true;
       document.head.appendChild(gaScript);
 
