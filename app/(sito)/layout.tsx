@@ -74,14 +74,7 @@ export default async function SitoLayout({
       <body className="flex min-h-screen flex-col overflow-x-hidden bg-[#f1fafa] font-sans text-[1.125rem] leading-relaxed text-[#0c101a]">
         {/* 1. Configurazione e script Iubenda */}
         <TrackingScripts />
-        <Suspense
-          fallback={
-            <header className="sticky top-0 z-50 h-20 w-full bg-blue-950 shadow-lg" />
-          }
-        >
-          <Navbar links={menuLinks} />
-        </Suspense>
-
+        <Navbar links={menuLinks} />
         <main className="w-full flex-1">{children}</main>
 
         <footer className="bg-slate-950 text-slate-300">
