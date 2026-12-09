@@ -1,6 +1,6 @@
 {
-  "commit": "b4d94dc8df86e996f20d0f35eab6ef4ba3938178",
-  "generated": "2026-12-08T10:47:01.269Z",
+  "commit": "08a64b09f755c782eb43b76be1d0cd44c9c9dc50",
+  "generated": "2026-12-09T18:21:17.056Z",
   "metadata": [
     {
       "__outstatic": {
@@ -454,22 +454,6 @@
     },
     {
       "__outstatic": {
-        "commit": "9ef39edfa355c2ac8fd272a5537160ffb45139ad",
-        "hash": "2741368486",
-        "path": "outstatic/content/pagine/speciale-45.md"
-      },
-      "author": {
-        "name": "",
-        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
-      },
-      "collection": "pagine",
-      "publishedAt": "2026-12-07T18:43:22.577Z",
-      "slug": "speciale-45",
-      "status": "published",
-      "title": "Speciale 45°"
-    },
-    {
-      "__outstatic": {
         "commit": "23113cb102ba164cbff1754daae964001fdb39a8",
         "hash": "2613430045",
         "path": "outstatic/content/pagine/calcoli-e-percorsi.md"
@@ -553,6 +537,22 @@
       "slug": "contatti",
       "status": "published",
       "title": "Contatti"
+    },
+    {
+      "__outstatic": {
+        "commit": "08a64b09f755c782eb43b76be1d0cd44c9c9dc50",
+        "hash": "161917829",
+        "path": "outstatic/content/pagine/speciale-45.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "pagine",
+      "publishedAt": "2026-12-07T18:43:22.577Z",
+      "slug": "speciale-45",
+      "status": "published",
+      "title": "Speciale 45°"
     }
   ]
 }
