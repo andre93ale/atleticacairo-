@@ -20,7 +20,7 @@ Oggi, a quarantacinque anni di distanza da quel momento fondativo, celebriamo no
 \
 Titoli Italiani Master e C.S.I.: Atleti del calibro di Valerio Brignone, Pier Mariano Penone e Sergio Lovanio hanno dominato nelle gare di mezzofondo, conquistando titoli italiani nelle rispettive categorie, dimostrando che la passione non ha età.
 
-### Eccellenze Giovanili: Il talento sbocciato in casa nostra ha raggiunto vette notevoli:\*\*Luca Sabatini ha scritto il suo nome nell'albo d'oro con il titolo italiano Cadetti nel salto in alto.
+### Eccellenze Giovanili: Il talento sbocciato in casa nostra ha raggiunto vette notevoli: Luca Sabatini ha scritto il suo nome nell'albo d'oro con il titolo italiano Cadetti nel salto in alto.
 
 \
 Simona Chiarlone ha raggiunto la 2ª posizione nella graduatoria nazionale cadette nel lancio del disco.\

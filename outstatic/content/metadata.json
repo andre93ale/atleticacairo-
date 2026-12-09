@@ -1,6 +1,6 @@
 {
-  "commit": "08a64b09f755c782eb43b76be1d0cd44c9c9dc50",
-  "generated": "2026-12-09T18:21:17.056Z",
+  "commit": "1d3ee40f752a8980b12dc43f21e0f78ae5d9e0fc",
+  "generated": "2026-12-09T18:27:00.216Z",
   "metadata": [
     {
       "__outstatic": {
@@ -540,8 +540,8 @@
     },
     {
       "__outstatic": {
-        "commit": "08a64b09f755c782eb43b76be1d0cd44c9c9dc50",
-        "hash": "161917829",
+        "commit": "1d3ee40f752a8980b12dc43f21e0f78ae5d9e0fc",
+        "hash": "153105159",
         "path": "outstatic/content/pagine/speciale-45.md"
       },
       "author": {
