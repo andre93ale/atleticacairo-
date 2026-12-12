@@ -58,8 +58,7 @@ export default function TrackingScripts() {
 
       // 5. Carica Google Analytics (GA4)
       const gaScript = document.createElement("script");
-      gaScript.src =
-        "https://www.googletagmanager.com/gtag/js?id=UA-78457588-1";
+      gaScript.src = "https://googletagmanager.com";
       gaScript.async = true;
       document.head.appendChild(gaScript);
 
@@ -74,7 +73,7 @@ export default function TrackingScripts() {
     };
 
     // Avvia dopo 1.5 secondi oppure subito alla prima interazione dell'utente
-    const timer = setTimeout(loadScripts, 1500);
+    const timer = setTimeout(loadScripts, 3500);
     const events = ["scroll", "mousemove", "touchstart", "keydown"];
     events.forEach((evt) =>
       window.addEventListener(evt, loadScripts, { once: true, passive: true }),
