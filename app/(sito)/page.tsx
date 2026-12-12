@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { getHomeData, markdownToHtml } from "@/lib/outstatic";
-import CinquePerMilleModal from "@/components/CinquePerMilleModal";
+import dynamic from "next/dynamic";
+const CinquePerMilleModal = dynamic(
+  () => import("@/components/CinquePerMilleModal"),
+);
 import Image from "next/image";
 
 export default async function HomePage() {
@@ -192,6 +195,7 @@ export default async function HomePage() {
             src={homePage?.coverImage || "/images/bg_group.webp"}
             alt="Gruppo Atletica Cairo"
             fill
+            quality={65}
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
           />
@@ -406,6 +410,7 @@ export default async function HomePage() {
             src="/images/iva3136-2-U1MD.webp"
             alt="Per tenersi in forma ad ogni età"
             fill
+            quality={65}
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
           />
