@@ -58,7 +58,7 @@ export default function TrackingScripts() {
 
       // 5. Carica Google Analytics (GA4)
       const gaScript = document.createElement("script");
-      gaScript.src = "https://googletagmanager.com";
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-7DM10JYDWX";
       gaScript.async = true;
       document.head.appendChild(gaScript);
 
