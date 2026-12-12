@@ -106,7 +106,7 @@ export default async function HomePage() {
           News ed Eventi
         </h2>
         {latestPosts.length > 0 ? (
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid gap-8 md:grid-cols-2">
             {latestPosts.map((post) => (
               <article
                 key={post.slug}
