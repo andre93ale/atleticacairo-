@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   experimental: {
     inlineCss: true,
   },
+  images: { formats: ["image/avif", "image/webp"] },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

@@ -69,6 +69,7 @@ export default async function HomePage() {
             fill
             sizes="100vw"
             preload
+            quality={65}
             fetchPriority="high"
             className="object-cover opacity-55"
           />
@@ -121,6 +122,7 @@ export default async function HomePage() {
                       src={post.coverImage}
                       alt={post.title}
                       fill
+                      quality={65}
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       className="object-cover"
                     />

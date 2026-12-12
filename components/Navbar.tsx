@@ -117,6 +117,7 @@ export default function Navbar({ links }: { links: NavLink[] }) {
                 width={180}
                 height={80}
                 preload
+                quality={65}
                 className={`w-auto object-contain transition-transform ${
                   isTransparent ? "h-16 md:h-20" : "h-14"
                 }`}
