@@ -14,8 +14,8 @@ export default async function HomePage() {
     name: "A.S.D. Atletica Cairo",
     alternateName: "Atletica Cairo",
     url: "https://atleticacairo.it",
-    logo: "https://atleticacairo.it",
-    image: "https://atleticacairo.it",
+    logo: "https://www.atleticacairo.it/images/logo.webp",
+    image: "https://www.atleticacairo.it/images/logo.webp",
     description:
       "Associazione Sportiva Dilettantistica Atletica Cairo fondata nel 1980. Corsi di atletica leggera, corsa, pista e preparazione atletica allo Stadio Comunale Cesare Brin di Cairo Montenotte (SV).",
     foundingDate: "1980-03",

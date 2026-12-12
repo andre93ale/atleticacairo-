@@ -3,6 +3,7 @@
 import { useState, useEffect, Suspense } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 export type NavLink = {
   href: string;
@@ -90,12 +91,12 @@ export default function Navbar({ links }: { links: NavLink[] }) {
       </Suspense>
 
       <header
-        className={`z-50 w-full text-white transition-all duration-300 ${
+        className={`z-50 w-full text-white transition-colors duration-200 ${
           isHome ? "fixed top-0 left-0" : "sticky top-0"
         } ${
           isTransparent
             ? "bg-gradient-to-b from-black/60 to-transparent py-2"
-            : "bg-blue-950/90 shadow-lg backdrop-blur-md"
+            : "bg-blue-950/95 md:bg-blue-950/90 md:backdrop-blur-md"
         }`}
       >
         <nav className="mx-auto max-w-6xl px-4">
@@ -110,12 +111,13 @@ export default function Navbar({ links }: { links: NavLink[] }) {
               className="absolute left-1/2 flex -translate-x-1/2 items-center md:static md:translate-x-0"
               onClick={() => setIsOpen(false)}
             >
-              <img
+              <Image
                 src="/images/logo.webp"
                 alt="Logo A.S.D. Atletica Cairo"
                 width={180}
                 height={80}
-                className={`w-auto object-contain transition-all duration-300 ${
+                preload
+                className={`w-auto object-contain transition-transform ${
                   isTransparent ? "h-16 md:h-20" : "h-14"
                 }`}
               />
