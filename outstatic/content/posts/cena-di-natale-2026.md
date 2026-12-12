@@ -1,7 +1,7 @@
 ---
 title: Cena di Natale 2026
 publishedAt: 2026-12-06T13:41:26.383Z
-status: published
+status: draft
 author:
   name: ""
   picture: https://avatars.githubusercontent.com/u/9781904?v=4
