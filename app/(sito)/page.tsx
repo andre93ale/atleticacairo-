@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getHomeData, markdownToHtml } from "@/lib/outstatic";
 import CinquePerMilleModal from "@/components/CinquePerMilleModal";
+import Image from "next/image";
 
 export default async function HomePage() {
   const { homePage, latestPosts } = await getHomeData();
@@ -62,12 +63,14 @@ export default async function HomePage() {
       {/* 1. HERO BANNER (Larghezza piena edge-to-edge sotto l'header trasparente) */}
       <section className="relative w-full overflow-hidden bg-blue-950 pt-36 pb-20 text-white shadow-xl md:pt-44 md:pb-28">
         {homePage?.coverImage && (
-          <img
+          <Image
             src={homePage.coverImage}
             alt="Atletica Cairo"
+            fill
+            sizes="100vw"
+            preload
             fetchPriority="high"
-            decoding="sync"
-            className="absolute inset-0 h-full w-full object-cover opacity-55"
+            className="object-cover opacity-55"
           />
         )}
         <div className="relative z-10 mx-auto max-w-6xl px-4">
@@ -113,13 +116,15 @@ export default async function HomePage() {
                 className="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
               >
                 {post.coverImage ? (
-                  <img
-                    src={post.coverImage}
-                    alt={post.title}
-                    className="h-48 w-full object-cover"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <div className="relative h-48 w-full overflow-hidden">
+                    <Image
+                      src={post.coverImage}
+                      alt={post.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      className="object-cover"
+                    />
+                  </div>
                 ) : (
                   <div className="flex h-48 w-full items-center justify-center bg-blue-100 text-sm font-medium text-blue-800">
                     Atletica Cairo
@@ -180,11 +185,13 @@ export default async function HomePage() {
             </Link>
           </div>
         </div>
-        <div className="overflow-hidden rounded-2xl shadow-md">
-          <img
+        <div className="relative h-80 w-full overflow-hidden rounded-2xl shadow-md md:h-96">
+          <Image
             src={homePage?.coverImage || "/images/bg_group.webp"}
             alt="Gruppo Atletica Cairo"
-            className="h-full max-h-96 w-full object-cover"
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-cover"
           />
         </div>
       </section>
@@ -392,13 +399,13 @@ export default async function HomePage() {
       {/* 6. SEZIONE PER TENERSI IN FORMA AD OGNI ETÀ */}
       <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-6 md:grid-cols-2 md:py-10">
         {/* Immagine a sinistra su desktop per alternare il layout */}
-        <div className="overflow-hidden rounded-2xl shadow-md md:order-first">
-          <img
+        <div className="relative h-80 w-full overflow-hidden rounded-2xl shadow-md md:order-first md:h-96">
+          <Image
             src="/images/iva3136-2-U1MD.webp"
             alt="Per tenersi in forma ad ogni età"
-            className="h-full max-h-96 w-full object-cover"
-            loading="lazy"
-            decoding="async"
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-cover"
           />
         </div>
 

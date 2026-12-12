@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, markdownToHtml } from "@/lib/outstatic";
 import { getAllPostsSlugs } from "@/lib/outstatic";
+import Image from "next/image";
 
 async function NewsContent({
   paramsPromise,
@@ -43,11 +44,14 @@ async function NewsContent({
       </header>
 
       {post.coverImage && (
-        <div className="overflow-hidden rounded-2xl shadow-md">
-          <img
+        <div className="relative h-80 w-full overflow-hidden rounded-2xl shadow-md md:h-96">
+          <Image
             src={post.coverImage}
             alt={post.title}
-            className="max-h-[450px] w-full object-cover"
+            fill
+            sizes="(max-width: 768px) 100vw, 768px"
+            preload
+            className="object-cover"
           />
         </div>
       )}
