@@ -1,6 +1,6 @@
 {
-  "commit": "98c5f6800436709255d046661ab0a7773cb2dd1d",
-  "generated": "2026-12-12T08:35:58.087Z",
+  "commit": "fedacfb9bb68e894bd91daadfc82926f79df5fd4",
+  "generated": "2026-12-15T14:55:28.265Z",
   "metadata": [
     {
       "__outstatic": {
@@ -553,6 +553,23 @@
       "slug": "cena-di-natale-2026",
       "status": "draft",
       "title": "Cena di Natale 2026"
+    },
+    {
+      "__outstatic": {
+        "commit": "fedacfb9bb68e894bd91daadfc82926f79df5fd4",
+        "hash": "3871360328",
+        "path": "outstatic/content/posts/5000-di-natale.md"
+      },
+      "author": {
+        "name": "",
+        "picture": "https://avatars.githubusercontent.com/u/9781904?v=4"
+      },
+      "collection": "posts",
+      "coverImage": "/images/5000_natale-U1Mj.webp",
+      "publishedAt": "2026-12-15T14:53:49.445Z",
+      "slug": "5000-di-natale",
+      "status": "published",
+      "title": "5000 di Natale"
     }
   ]
 }
