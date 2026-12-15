@@ -1,7 +1,19 @@
 {
-  "commit": "297d70effc86b2cb42f6ea8515ebcf7db17acf98",
-  "generated": "2026-12-07T15:57:29.058Z",
+  "commit": "b763a660454e95cc9d42ccde3b7c49455f8eee48",
+  "generated": "2026-12-15T14:55:08.520Z",
   "media": [
+    {
+      "__outstatic": {
+        "commit": "b763a660454e95cc9d42ccde3b7c49455f8eee48",
+        "hash": "3821007593",
+        "path": "public/images/5000_natale-U1Mj.webp"
+      },
+      "alt": "",
+      "filename": "5000_natale-U1Mj.webp",
+      "publishedAt": "2026-12-15T14:55:08.520Z",
+      "source": "images",
+      "type": "image"
+    },
     {
       "__outstatic": {
         "commit": "",
