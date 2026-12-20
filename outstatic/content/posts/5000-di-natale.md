@@ -1,7 +1,7 @@
 ---
 title: 5000 di Natale
 publishedAt: 2026-12-15T14:53:49.445Z
-status: published
+status: draft
 author:
   name: ""
   picture: https://avatars.githubusercontent.com/u/9781904?v=4

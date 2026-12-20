@@ -1,6 +1,6 @@
 {
-  "commit": "fedacfb9bb68e894bd91daadfc82926f79df5fd4",
-  "generated": "2026-12-15T14:55:28.265Z",
+  "commit": "7bf9105f1d17c853b51b337153211e2b958349a2",
+  "generated": "2026-12-20T16:37:34.744Z",
   "metadata": [
     {
       "__outstatic": {
@@ -556,8 +556,8 @@
     },
     {
       "__outstatic": {
-        "commit": "fedacfb9bb68e894bd91daadfc82926f79df5fd4",
-        "hash": "3871360328",
+        "commit": "7bf9105f1d17c853b51b337153211e2b958349a2",
+        "hash": "3581552119",
         "path": "outstatic/content/posts/5000-di-natale.md"
       },
       "author": {
@@ -568,7 +568,7 @@
       "coverImage": "/images/5000_natale-U1Mj.webp",
       "publishedAt": "2026-12-15T14:53:49.445Z",
       "slug": "5000-di-natale",
-      "status": "published",
+      "status": "draft",
       "title": "5000 di Natale"
     }
   ]
