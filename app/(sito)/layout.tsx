@@ -79,7 +79,7 @@ export default async function SitoLayout({
         <main className="w-full flex-1">{children}</main>
 
         <footer className="bg-slate-950 text-slate-300">
-          <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 text-center sm:grid-cols-2 sm:text-left lg:grid-cols-4">
             {/* Colonna 1: Sede e Dati Fiscali */}
             <div className="space-y-2 text-sm">
               <h3 className="text-base font-bold text-white">
@@ -130,7 +130,7 @@ export default async function SitoLayout({
                 Seguici sui nostri canali ufficiali per foto, gare e
                 aggiornamenti.
               </p>
-              <div className="flex items-center gap-4 pt-1">
+              <div className="flex items-center justify-center gap-4 pt-1 sm:justify-start">
                 {/* Facebook */}
                 <a
                   href="https://www.facebook.com/AtleticaCairo"
