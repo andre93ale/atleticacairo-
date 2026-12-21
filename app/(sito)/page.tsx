@@ -163,7 +163,7 @@ export default async function HomePage() {
       {/* 3. SEZIONE PASSIONE (Sfondo trasparente, senza bordo né ombra) */}
       <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-6 md:grid-cols-2 md:py-10">
         <div className="space-y-4 text-center md:text-left">
-          <span className="text-xs font-bold uppercase tracking-widest text-amber-600">
+          <span className="text-xs font-bold uppercase tracking-widest text-blue-900">
             Cairo Montenotte, SV
           </span>
           <h2 className="text-3xl font-extrabold text-blue-950">
@@ -421,7 +421,7 @@ export default async function HomePage() {
           {/* Colonna Testo: flex-col justify-between allinea il bottone al fondo immagine su desktop */}
           <div className="flex flex-col justify-between space-y-6 text-center md:text-left">
             <div className="space-y-3">
-              <span className="text-xs font-bold uppercase tracking-widest text-amber-600">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-900">
                 Richiedi informazioni in sede
               </span>
               <h2 className="text-3xl font-extrabold text-blue-950">
