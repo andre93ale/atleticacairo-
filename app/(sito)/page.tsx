@@ -77,33 +77,32 @@ export default async function HomePage() {
             className="object-cover opacity-55"
           />
         )}
-        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-20 flex flex-col items-center md:items-start text-center md:text-left">
-          <span className="text-xs uppercase tracking-widest font-semibold mb-2">
-            Cairo Montenotte (SV) • Dal 1980
-          </span>
-
-          <h1 className="text-3xl sm:text-5xl font-bold leading-tight max-w-2xl">
-            Associazione Sportiva Dilettantistica ATLETICA CAIRO
-          </h1>
-
-          <p className="mt-4 text-base sm:text-lg max-w-xl mx-auto md:mx-0">
-            Corsa, pista, preparazione atletica e passione sportiva per giovani
-            e adulti allo Stadio Comunale &ldquo;Cesare Brin&rdquo;.
-          </p>
-
-          <div className="mt-7 flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3.5 w-full sm:w-auto">
-            <Link
-              href="/contatti"
-              className="w-full sm:w-auto text-center px-6 py-3 rounded-full font-semibold"
-            >
-              Contattaci
-            </Link>
-            <Link
-              href="/chi-siamo"
-              className="w-full sm:w-auto text-center px-6 py-3 rounded-full font-semibold"
-            >
-              La nostra storia
-            </Link>
+        <div className="relative z-10 mx-auto max-w-6xl px-4">
+          <div className="mx-auto max-w-3xl space-y-6 text-center md:mx-0 md:text-left">
+            <span className="inline-block rounded-full bg-blue-950/75 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-blue-100">
+              Cairo Montenotte (SV) • Dal 1980
+            </span>
+            <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">
+              Associazione Sportiva Dilettantistica ATLETICA CAIRO
+            </h1>
+            <p className="text-lg text-blue-100">
+              Corsa, pista, preparazione atletica e passione sportiva per
+              giovani e adulti allo Stadio Comunale &ldquo;Cesare Brin&rdquo;.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4 pt-2 md:justify-start">
+              <Link
+                href="/contatti"
+                className="rounded-lg bg-amber-500 px-6 py-3 font-bold text-slate-950 transition hover:bg-amber-400"
+              >
+                Contattaci
+              </Link>
+              <Link
+                href="/chi-siamo"
+                className="rounded-lg border border-white/40 bg-white/10 px-6 py-3 font-semibold text-white transition hover:bg-white/20"
+              >
+                La nostra storia
+              </Link>
+            </div>
           </div>
         </div>
       </section>
