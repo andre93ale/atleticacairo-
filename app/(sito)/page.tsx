@@ -181,7 +181,7 @@ export default async function HomePage() {
               amanti dell&apos;atletica leggera.
             </p>
           )}
-          <div className="flex flex-wrap justify-center pt-2 md:justify-start">
+          <div className="pt-2">
             <Link
               href="/chi-siamo"
               className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-800"
@@ -421,10 +421,10 @@ export default async function HomePage() {
           <span className="inline-block text-sm font-bold uppercase tracking-widest text-blue-800">
             Richiedi informazioni in sede
           </span>
-          <h2 className="text-[2rem] font-extrabold leading-tight text-[#0c101a] md:text-[2.75rem] justify-center md:justify-start">
+          <h2 className="text-[2rem] font-extrabold leading-tight text-[#0c101a] md:text-[2.75rem]">
             PER TENERSI IN FORMA AD OGNI ETÀ
           </h2>
-          <div className="flex flex-wrap justify-center pt-2 md:justify-start">
+          <div className="pt-2">
             <Link
               href="/contatti"
               className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-800"
