@@ -78,8 +78,8 @@ export default async function HomePage() {
           />
         )}
         <div className="relative z-10 mx-auto max-w-6xl px-4">
-          <div className="max-w-3xl space-y-6">
-            <span className="inline-block rounded-full bg-blue-950/75 px-2 py-2 text-xs font-semibold uppercase tracking-wider text-blue-100">
+          <div className="mx-auto max-w-3xl space-y-6 text-center md:mx-0 md:text-left">
+            <span className="inline-block rounded-full bg-blue-950/75 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-blue-100">
               Cairo Montenotte (SV) • Dal 1980
             </span>
             <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">
@@ -89,7 +89,7 @@ export default async function HomePage() {
               Corsa, pista, preparazione atletica e passione sportiva per
               giovani e adulti allo Stadio Comunale &ldquo;Cesare Brin&rdquo;.
             </p>
-            <div className="flex flex-wrap gap-4 pt-2">
+            <div className="flex flex-wrap justify-center gap-4 pt-2 md:justify-start">
               <Link
                 href="/contatti"
                 className="rounded-lg bg-amber-500 px-6 py-3 font-bold text-slate-950 transition hover:bg-amber-400"
@@ -162,26 +162,27 @@ export default async function HomePage() {
 
       {/* 3. SEZIONE PASSIONE (Sfondo trasparente, senza bordo né ombra) */}
       <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-6 md:grid-cols-2 md:py-10">
-        <div className="space-y-5">
-          <span className="inline-block text-sm font-bold uppercase tracking-widest text-blue-800">
+        <div className="space-y-4 text-center md:text-left">
+          <span className="text-xs font-bold uppercase tracking-widest text-blue-950">
             Cairo Montenotte, SV
           </span>
-          <h2 className="text-[2rem] font-extrabold leading-tight text-[#0c101a] md:text-[2.75rem]">
-            {homePage?.title || "Lo Sport la nostra Passione"}
+          <h2 className="text-3xl font-extrabold text-blue-950">
+            Lo Sport la nostra Passione
           </h2>
-          {homeHtml ? (
-            <div
-              className="prose prose-lg max-w-none text-[1.125rem] leading-relaxed text-[#0c101a] prose-p:text-[1.125rem] prose-p:leading-relaxed prose-p:text-[#0c101a] prose-strong:text-[#0c101a]"
-              dangerouslySetInnerHTML={{ __html: homeHtml }}
-            />
-          ) : (
-            <p className="text-[1.125rem] leading-relaxed text-[#0c101a]">
-              L&apos;Associazione Sportiva Dilettantistica &ldquo;Atletica
-              Cairo&rdquo; nasce nel marzo 1980 per aggregazione spontanea di
-              amanti dell&apos;atletica leggera.
-            </p>
-          )}
-          <div className="pt-2">
+          <p className="font-semibold text-slate-800">
+            L&apos;Associazione Sportiva Dilettantistica &ldquo;Atletica
+            Cairo&rdquo;
+          </p>
+          <p className="text-slate-600 leading-relaxed">
+            nasce nel marzo 1980 per aggregazione spontanea di amanti
+            dell&apos;atletica leggera.
+          </p>
+          <p className="text-slate-600 leading-relaxed">
+            Nel corso di questi anni l&apos;Associazione ha partecipato con i
+            suoi atleti a competizioni in ogni parte d&apos;Italia e
+            all&apos;estero, ottenendo risultati di importante rilievo.
+          </p>
+          <div className="pt-2 text-center md:text-left">
             <Link
               href="/chi-siamo"
               className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-800"
@@ -190,6 +191,7 @@ export default async function HomePage() {
             </Link>
           </div>
         </div>
+
         <div className="relative h-80 w-full overflow-hidden rounded-2xl shadow-md md:h-96">
           <Image
             src={homePage?.coverImage || "/images/bg_group.webp"}
@@ -403,34 +405,38 @@ export default async function HomePage() {
       </section>
 
       {/* 6. SEZIONE PER TENERSI IN FORMA AD OGNI ETÀ */}
-      <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-6 md:grid-cols-2 md:py-10">
-        {/* Immagine a sinistra su desktop per alternare il layout */}
-        <div className="relative h-80 w-full overflow-hidden rounded-2xl shadow-md md:order-first md:h-96">
-          <Image
-            src="/images/iva3136-2-U1MD.webp"
-            alt="Per tenersi in forma ad ogni età"
-            fill
-            quality={65}
-            sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover"
-          />
-        </div>
+      <section className="mx-auto max-w-6xl px-4 py-12">
+        <div className="grid gap-8 md:grid-cols-2">
+          {/* Colonna Immagine */}
+          <div className="relative min-h-[280px] overflow-hidden rounded-2xl shadow-md">
+            <Image
+              src="/images/iva3136-2-U1MD.webp"
+              alt="Per tenersi in forma ad ogni età"
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover"
+            />
+          </div>
 
-        {/* Testo e pulsante */}
-        <div className="space-y-5">
-          <span className="inline-block text-sm font-bold uppercase tracking-widest text-blue-800">
-            Richiedi informazioni in sede
-          </span>
-          <h2 className="text-[2rem] font-extrabold leading-tight text-[#0c101a] md:text-[2.75rem]">
-            PER TENERSI IN FORMA AD OGNI ETÀ
-          </h2>
-          <div className="pt-2">
-            <Link
-              href="/contatti"
-              className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-800"
-            >
-              CONTATTACI
-            </Link>
+          {/* Colonna Testo: flex-col justify-between allinea il bottone al fondo immagine su desktop */}
+          <div className="flex flex-col justify-between space-y-6 text-center md:text-left">
+            <div className="space-y-3">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-950">
+                Richiedi informazioni in sede
+              </span>
+              <h2 className="text-3xl font-extrabold text-blue-950">
+                PER TENERSI IN FORMA AD OGNI ETÀ
+              </h2>
+            </div>
+
+            <div className="pt-2">
+              <Link
+                href="/contatti"
+                className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-800"
+              >
+                CONTATTACI
+              </Link>
+            </div>
           </div>
         </div>
       </section>
